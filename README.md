@@ -2,7 +2,7 @@
 
 Automated database for water sample collection data. Form submissions flow through automatically:
 
-```
+```text
 ArcGIS Form → Pipedream Webhook → GitHub Issue → GitHub Action → SQLite DB (versioned)
 ```
 
@@ -20,6 +20,7 @@ ArcGIS Form → Pipedream Webhook → GitHub Issue → GitHub Action → SQLite 
 
 1. Create a new repo on GitHub
 2. Push this code to it:
+
    ```bash
    git init
    git add .
@@ -44,6 +45,7 @@ ArcGIS Form → Pipedream Webhook → GitHub Issue → GitHub Action → SQLite 
 ### 3. Connect ArcGIS (when ready)
 
 In your ArcGIS Survey123 or Field Maps:
+
 1. Go to the survey settings → Webhooks
 2. Add a new webhook pointing to your Pipedream URL
 3. Configure it to send on new submissions
@@ -67,8 +69,10 @@ curl -X POST https://YOUR_PIPEDREAM_URL \
 ```
 
 Or create a GitHub Issue manually:
+
 1. Title: `[SUBMISSION] Test sample`
 2. Body (must be valid JSON):
+
    ```json
    {
      "date": "2024-01-15",
@@ -84,7 +88,7 @@ Or create a GitHub Issue manually:
 ## Database Schema
 
 | Field | Type | Description |
-|-------|------|-------------|
+| ------- | ------ | ------------- |
 | id | INTEGER | Auto-increment primary key |
 | submitted_at | TIMESTAMP | When processed by the system |
 | date | TEXT | Sample collection date |
@@ -102,19 +106,23 @@ The database is a standard SQLite file. You can:
 
 1. **Download and open locally** with any SQLite tool (DB Browser, DBeaver, etc.)
 2. **Query via command line**:
+
    ```bash
    sqlite3 data/samples.db "SELECT * FROM samples"
    ```
+
 3. **Check version history** via Git commits
 
 ## Version History
 
 Every form submission creates a Git commit. To see history:
+
 ```bash
 git log --oneline data/samples.db
 ```
 
 To restore a previous version:
+
 ```bash
 git checkout <commit-hash> -- data/samples.db
 ```
