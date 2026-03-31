@@ -1,0 +1,2 @@
+# This file ensures the data directory exists in git
+# The samples.db file will be created automatically on first submission
