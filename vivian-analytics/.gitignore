@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Data is inputs and derived artifacts, not source.
+data/raw/*
+data/interim/*
+data/processed/*
+data/figures/*
+!data/**/.gitkeep
+~$*.xlsx

@@ -11,3 +11,6 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# excel-translator keeps source/data in a folder named venv/ (not a real virtualenv)
+!excel-translator/venv/

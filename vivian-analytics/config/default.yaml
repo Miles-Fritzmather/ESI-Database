@@ -1,0 +1,39 @@
+# One file describes an end-to-end run. Each stage reads only its own block,
+# so you can point `analyze` at a different set of steps without touching
+# scrape or plot.
+
+paths:
+  raw: data/raw
+  interim: data/interim        # scrape output   (parquet + manifest.json)
+  processed: data/processed    # analyze output
+  figures: data/figures        # plot output
+
+scrape:
+  inputs:                      # globs, relative to the project root
+    - "data/raw/icpms_quant_2024-01-22.xlsx"
+    - "data/raw/icpms_quant_ng_2025.xlsx"
+  extractors:
+    - icpms_quant              # older Folder:/Sample:/Li / 7 [#3] Quant exports
+    - icpms_quant_ng           # newer SampleName / 88->88Sr[NG] Quant exports
+  strict: false                # true = abort the run on the first bad sheet
+  options: {}
+
+analyze:
+  steps:                       # ordered; [] = every registered step
+    - icpms_quant_sd
+    - icpms_cation_charge
+  params: {}                   # shared constants available to every step
+  options:
+    period_totals:
+      window: 3
+
+plot:
+  charts:                      # [] = every registered chart whose inputs exist
+    - cation_charge_2024
+    - cation_charge_2025
+  formats: [png]               # png, svg, pdf
+  dpi: 200
+  theme: light                 # light | dark
+  options:
+    region_totals:
+      title: "Total by region"

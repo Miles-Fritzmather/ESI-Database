@@ -1,0 +1,382 @@
+site_code,site_name,description,classification,watershed,latitude,longitude,n_aliases,n_samples
+GOWWTP-1,Govalle Waste Treatment Plant - raw influent sewage,Govalle Waste Treatment Plant - raw influent sewage,,,30.2489,-97.68103,1,3
+MW-12,Austin Tap Water from Phil Bennett's Lab,Austin Tap Water from Phil Bennett's Lab,,,30.28575,-97.73536,1,33
+WCWWTP-1,Walnut Creek Waste Treatment Plant - raw influent sewage,Walnut Creek Waste Treatment Plant - raw influent sewage,,,30.2804,-97.65447,1,5
+BAC-0,BAC-0,,Head Reference,Barton Creek,30.219363888888886,-98.17448055555556,1,0
+BAC-1,Barton Creek at Bell Springs Rd. (CR169),Barton Creek at Bell Springs Rd. (CR169),,Barton Creek,30.24443,-98.12257,2,13
+BAC-10,Barton Creek at Barton Skyway Dead End in Greenbelt,Barton Creek at Barton Skyway Dead End in Greenbelt,,Barton Creek,30.25525,-97.79087,2,4
+BAC-11,Barton Creek at Barton Springs Pool ~40m upstream at stair-step dam,Barton Creek at Barton Springs Pool ~40m upstream at stair-step dam,,Barton Creek,30.26368,-97.77298,3,9
+BAC-12,Barton Spring in Barton Spring Pool - Main Fault,Barton Spring in Barton Spring Pool - Main Fault,,Barton Creek,30.263682681,-97.770819742,4,4
+BAC-13,Upper Barton Spring,Upper Barton Spring,,Barton Creek,30.2636111111111,-97.7741666666667,2,4
+BAC-14,Downstream of Barton springs pool,Downstream of Barton springs pool,,Barton Creek,30.264166666666668,-97.76888888888888,5,0
+BAC-15,Lou Neff Point - Scenic spot Ann and Roy Butler Hike and Bike Trail,Lou Neff Point - Scenic spot Ann and Roy Butler Hike and Bike Trail,,Barton Creek,30.26722222222222,-97.76138888888889,4,0
+BAC-2,Barton Creek at FM 12 Bridge,Barton Creek at FM 12 Bridge,,Barton Creek,30.23803,-98.0666,2,12
+BAC-3,"Barton Creek at FM12 Bridge Ditch Flow -at
+top of travertine falls","Barton Creek at FM12 Bridge Ditch Flow -at
+top of travertine falls",,Barton Creek,30.23818,-98.0664,2,4
+BAC-4,Barton Creek at Trautwein Rd.,Barton Creek at Trautwein Rd.,,Barton Creek,30.23665,-98.02492,2,6
+BAC-5,Barton Creek at Fitzhugh Rd. Low Water Bridge,Barton Creek at Fitzhugh Rd. Low Water Bridge,,Barton Creek,30.24247,-98.01118,3,9
+BAC-6,Barton Creek at Hwy 71 Bridge,Barton Creek at Hwy 71 Bridge,,Barton Creek,30.29625,-97.92602,2,7
+BAC-7,Barton Creek at Creeks Edge Pkwy Dead End,Barton Creek at Creeks Edge Pkwy Dead End,,Barton Creek,30.28688,-97.88407,2,14
+BAC-8,Barton Creek at Lost Creek Blvd. ~30m upstream,Barton Creek at Lost Creek Blvd. ~30m upstream,,Barton Creek,30.27452,-97.84453,2,6
+BAC-9,Barton Creek in Greenbelt Upstream of Loop 1 Bridge,Barton Creek in Greenbelt Upstream of Loop 1 Bridge,,Barton Creek,30.2534,-97.81612,2,6
+BAC-C,Barton Creek Composite of Soil Samples,Barton Creek Composite of Soil Samples,,Barton Creek,,,1,0
+BAC-S1,Barton Creek at Bell Springs Rd. Sample Site - Next to Sample Site - SOIL,Barton Creek at Bell Springs Rd. Sample Site - Next to Sample Site - SOIL,,Barton Creek,30.24467,-98.12303,1,1
+BAC-S2,Barton Creek at Fitzhugh Sample Site - SOIL,Barton Creek at Fitzhugh Sample Site - SOIL,,Barton Creek,30.24234,-98.01142,1,1
+BAC-S3,Barton Creek at Creeks Edge dead end - SOIL,Barton Creek at Creeks Edge dead end - SOIL,,Barton Creek,30.28808,-97.88352,1,1
+BAC-S4,Barton Creek at Mopac and 360 Intersection - SOIL,Barton Creek at Mopac and 360 Intersection - SOIL,,Barton Creek,30.24811,-97.80206,1,1
+BAC-SX,Barton Creek at Bell Springs Rd. Sample Site - Above Roadcut - SOIL,Barton Creek at Bell Springs Rd. Sample Site - Above Roadcut - SOIL,,Barton Creek,,,1,1
+BRCKGbMP,Greenbelt on Mopac,Greenbelt on Mopac,,Barton Creek,30.2569444444444,-97.7866666666667,2,3
+BRCKGbSW,Creek on Spyglass greenbelt trail,Creek on Spyglass greenbelt trail,,Barton Creek,30.256944,-97.786667,2,0
+GRF1,Upper Glen Rose Fm. (Bell Springs Rd. Low H2O Crossing - Sample Site BAC1)  - Acetic Dissolution,Upper Glen Rose Fm. (Bell Springs Rd. Low H2O Crossing - Sample Site BAC1)  - Acetic Dissolution,,Barton Creek,30.24456,-98.12254,1,1
+GRF2,Upper Glen Rose Fm. (Bell Springs Rd. Roadcut) - Acetic Dissolution,Upper Glen Rose Fm. (Bell Springs Rd. Roadcut) - Acetic Dissolution,,Barton Creek,30.24784,-98.12548,1,1
+MW-5,MW5-072503-UF,Municipal Supply Water,Municipal Supply Water,Barton Creek,30.30157,-97.88707,3,10
+BOG-1,BOG-East Branch Headwaters,BOG-East Branch Headwaters,,Boggy Creek,30.300185,-97.712793,3,14
+BOG-10,BOG-Fort Branch,BOG-Fort Branch,,Boggy Creek,30.26418,-97.67763,2,5
+BOG-11,BOG-183 Trail Hwy,BOG-183 Trail Hwy,,Boggy Creek,30.26339,-97.67302,3,7
+BOG-2,BOG-Vineland,BOG-Vineland,,Boggy Creek,30.290185,-97.712793,3,7
+BOG-3,BOG-West Branch Headwaters,BOG-West Branch Headwaters,,Boggy Creek,30.29294,-97.71637,3,9
+BOG-4,BOG-Cherrywood Pocket Park,BOG-Cherrywood Pocket Park,,Boggy Creek,30.28997,-97.71525,3,13
+BOG-5,BOG-Upstream Pipe,BOG-Upstream Pipe,,Boggy Creek,30.2861,-97.70861,3,10
+BOG-6,BOG-Downstream Pipe,BOG-Downstream Pipe,,Boggy Creek,30.2856,-97.70833,3,9
+BOG-7,BOG-Greenbelt Rosewood,BOG-Greenbelt Rosewood,,Boggy Creek,30.2714,-97.71194,3,11
+BOG-7.1,BC 500,,,Boggy Creek,30.26945494,-97.71302153,1,2
+BOG-7.2,BC 250,,,Boggy Creek,30.26698537,-97.71449548,1,2
+BOG-7.3,C 0,,,Boggy Creek,30.26392459,-97.71221244,1,2
+BOG-7.4,C 250,,,Boggy Creek,30.26199,-97.70895148,1,2
+BOG-7.5,C 500,,,Boggy Creek,30.26129403,-97.70275167,2,4
+BOG-7.6,C 750,,,Boggy Creek,30.25918667,-97.69802148,1,2
+BOG-8,BOG-Govalle Park TF,BOG-Govalle Park TF,,Boggy Creek,30.25936,-97.69015,4,18
+BOG-8.1,AC 250,,,Boggy Creek,30.26090872,-97.68609231,1,2
+BOG-8.2,AC 500,,,Boggy Creek,30.26303176,-97.67931687,1,2
+BOG-9,BOG-Tannehill Branch,BOG-Tannehill Branch,,Boggy Creek,30.262,-97.68443,2,8
+BF,BF,Tributaries,Tributaries,Bull Creek,30.39194,-97.77421,1,10
+BLCKHwy360,BLCKHwy360,,wrong coordinates,Bull Creek,30.382472222222223,-97.77038888888889,1,3
+BLCKStEd,BLCKStEd,,wrong coordinates?,Bull Creek,30.382472222222223,-97.77038888888889,1,3
+BUC-C,Bull Creek Composite of Soil Samples,Bull Creek Composite of Soil Samples,,Bull Creek,,,1,0
+BUC-FP1,FP1,Bedrock,Bedrock,Bull Creek,30.41114,-97.75504,2,0
+BUC-FP2,FP2,Bedrock,Bedrock,Bull Creek,30.40926,-97.75505,2,0
+BUC-FP3,FP3,Bedrock,Bedrock,Bull Creek,30.40706,-97.75394,2,0
+BUC-FP4,FP4,Bedrock,Bedrock,Bull Creek,30.40691,-97.75111,2,0
+BUC-GHT1,GHT1,Bedrock,Bedrock,Bull Creek,30.38839,-97.75838,2,0
+BUC-GHT2,GHT2,Bedrock,Bedrock,Bull Creek,30.38866,-97.75963,2,0
+BUC-GHT3,GHT3,Bedrock,Bedrock,Bull Creek,30.3884,-97.75927,2,0
+BUC-LP1,LP1,Bedrock,Bedrock,Bull Creek,30.37891,-97.78172,2,0
+BUC-LPS1,LPS1,Soil,Soil,Bull Creek,30.37963,-97.78422,2,0
+BUC-LPS2,LPS2,Soil,Soil,Bull Creek,30.38643,-97.78519,2,0
+BUC-LPS3,LPS3,Soil,Soil,Bull Creek,30.38908,-97.78845,2,0
+BUC-LPS4,LPS4,Soil,Soil,Bull Creek,30.37894,-97.77833,2,0
+BUC-LPS5,LPS5,Soil,Soil,Bull Creek,30.37799,-97.77991,2,3
+BUC-S1,Bull Creek at Patrice Circle - SOIL,Bull Creek at Patrice Circle - SOIL,,Bull Creek,30.42559,-97.81416,1,1
+BUC-S2,Bull Creek at St Edwards Park - SOIL,Bull Creek at St Edwards Park - SOIL,,Bull Creek,30.40618,-97.79314,1,1
+BUC-S3,Bull Creek on Courtyard Dr. - SOIL,Bull Creek on Courtyard Dr. - SOIL,,Bull Creek,30.35164,-97.79372,1,1
+BUC-S4,West Bull 150m North of 2222 - SOIL,West Bull 150m North of 2222 - SOIL,,Bull Creek,30.37181,-97.80162,1,1
+BUC-SE1,SE1,Bedrock,Bedrock,Bull Creek,30.40425,-97.79077,2,0
+BUC-SE2,SE2,Bedrock,Bedrock,Bull Creek,30.40433,-97.78964,2,0
+BUC-SES1,SES1,Soil,Soil,Bull Creek,30.40425,-97.79077,2,0
+BUC-SES2,SES2,Soil,Soil,Bull Creek,30.40585,-97.7909,2,0
+BUC-TPS1,TPS1,Soil,Soil,Bull Creek,30.42214,-97.79858,2,0
+BUC-TWB,TWB,Soil,Soil,Bull Creek,30.4311317016,-97.7807308968,2,0
+BUC-TWT,TWT,Soil,Soil,Bull Creek,30.4324610858,-97.7796141423,2,0
+BUC-TapCLB,CLB,Tap,Tap,Bull Creek,30.357122,-97.785644,2,3
+BUC-TapSBK,SBK,Tap,Tap,Bull Creek,30.453209,-97.826995,2,12
+BUC-TapTCB,TCB,Tap,Tap,Bull Creek,30.4045222567,-97.8513083659,2,6
+BUC-WFH,WFH,Soil,Soil,Bull Creek,30.4325557423,-97.7788400635,2,0
+BUC-XB,XB,Soil,Soil,Bull Creek,30.37112,-97.74872,2,0
+BUC-XS,XS,Soil,Soil,Bull Creek,30.36651,-97.74741,2,0
+BUC1,Bull Creek on Balcones Preserve - NW Fork off of Patrice Dr. Circle,Bull Creek on Balcones Preserve - NW Fork off of Patrice Dr. Circle,,Bull Creek,30.4257,-97.81457,2,7
+BUC2,Bull Creek in St. Edwards District Park,Bull Creek in St. Edwards District Park,,Bull Creek,30.40603,-97.79352,2,12
+BUC3.5,"Reference?, no samples","Reference?, no samples",,Bull Creek,30.382258333333333,-97.77062222222222,1,0
+BUC3.5TAE,AE,Tributaries,Tributaries,Bull Creek,30.38267,-97.76894,2,6
+BUC3.5TAN,AN,Tributaries,same tributari than 3T but near to bull,Bull Creek,30.3829,-97.76935,2,6
+BUC3.5TAS,AS,Tributaries,Tributaries,Bull Creek,30.38245,-97.7689,2,18
+BUC3T,Bull Creek on Great Hills Golf Course at Simmons Rd dead ends into apt complex,Bull Creek on Great Hills Golf Course at Simmons Rd dead ends into apt complex,,Bull Creek,30.3935,-97.7635,2,7
+BUC4,Bull Creek at 360 in Bull Creek District Park,Bull Creek at 360 in Bull Creek District Park,,Bull Creek,30.37202,-97.78478,2,6
+BUC4.1,Bull Creek off Hwy 360N,Bull Creek off Hwy 360N,,Bull Creek,30.37124,-97.7851,1,1
+BUC4.3,Bull Creek District Park,Bull Creek District Park,,Bull Creek,30.366969833333332,-97.78504983333333,2,3
+BUC5T,West Bull Creek in Long Canyon Development by Deep Spring Cove,West Bull Creek in Long Canyon Development by Deep Spring Cove,,Bull Creek,30.36942,-97.82085,2,6
+BUC6T,West Bull Creek on 2222 just East of Bell Mountain Rd.,West Bull Creek on 2222 just East of Bell Mountain Rd.,,Bull Creek,30.36723,-97.79698,2,9
+BUC7T,West Bull Creek Watershed - 360 Drapery Spring,West Bull Creek Watershed - 360 Drapery Spring,,Bull Creek,30.35642,-97.79322,1,112
+BUC8,Bull Creek Mouth (near where creek empties into Lake Austin),Bull Creek Mouth (near where creek empties into Lake Austin),,Bull Creek,30.35417,-97.7834,1,8
+BW,BW,Springs,Springs,Bull Creek,30.3729585362,-97.7691219887,1,6
+CC,CC,Tributaries,Tributaries,Bull Creek,30.42657,-97.8141,1,6
+ED,ED,Tributaries,Tributaries,Bull Creek,30.40426,-97.79301,1,6
+EM,EM,Tributaries,Tributaries,Bull Creek,30.4604,-97.79385,1,6
+EN,EN,Tributaries,Tributaries,Bull Creek,30.41618,-97.79561,1,6
+FE,FE,Tributaries,Tributaries,Bull Creek,30.40804,-97.75447,1,21
+FG,FG,Tributaries,Tributaries,Bull Creek,30.40636,-97.75383,1,6
+FK,FK,Springs,Springs,Bull Creek,30.4190091733,-97.8126968836,1,6
+FN,FN,Tributaries,Tributaries,Bull Creek,30.4105,-97.75639,1,21
+FW,FW,Tributaries,Tributaries,Bull Creek,30.41082,-97.75726,1,6
+FY,FY,Springs,Springs,Bull Creek,30.4298816162,-97.8348087033,1,6
+LN,LN,Springs,Springs,Bull Creek,30.4136417805,-97.8224634633,1,6
+LR,LR,Springs,Springs,Bull Creek,30.4046435098,-97.8264396072,1,6
+MV,MV,Tributaries,Tributaries,Bull Creek,30.42323,-97.79353,1,18
+MW-2,Austin Tap Water from Residence 2,Austin Tap Water from Residence 2,,Bull Creek,30.37029,-97.8195,1,6
+MW-9,Austin Tap Water from Residence 9,Austin Tap Water from Residence 9,,Bull Creek,30.41845,-97.78035,1,6
+PC,PC,Tributaries,Tributaries,Bull Creek,30.42177,-97.80903,1,6
+PN,PN,Tributaries,Tributaries,Bull Creek,30.41931,-97.81087,1,6
+SH,SH,Springs,Springs,Bull Creek,30.3728398998,-97.7642791464,1,6
+TB,TB,Springs,Springs,Bull Creek,30.4315368665,-97.8168667902,1,6
+TF,TF,Springs,Springs,Bull Creek,30.426950788,-97.8184624465,1,6
+TL,TL,Springs,Springs,Bull Creek,30.4095916588,-97.752561493,1,6
+TR,TR,Tributaries,Tributaries,Bull Creek,30.42078,-97.79829,1,12
+TS,TS,Springs,Springs,Bull Creek,30.425406,-97.814647,1,6
+TT,TT,Springs,Springs,Bull Creek,30.3972755362,-97.7698122897,1,6
+TW,TW,Springs,Springs,Bull Creek,30.4309789037,-97.7822526955,1,6
+DWTP,Davis Water Treatment Plant - City Water (treated),Davis Water Treatment Plant - City Water (treated),,Colorado River,30.31701,-97.77269,1,6
+TL-1,Town Lake Intake - Colorado River,Town Lake Intake - Colorado River,,Colorado River,31.2653,-98.75285,1,2
+MW-4,Austin Tap Water from Residence 4,Austin Tap Water from Residence 4,,Harper's Branch,30.23429,-97.73878,1,10
+5747305,Westcave Well,,,Hill Country,30.3373444,-98.1411306,0,2
+5747310,Hamilton Pool Well,,,Hill Country,30.3423611,-98.1281111,0,2
+5747310 Rep,Hamilton Pool Well (5747310 Rep),,,Hill Country,30.3423611,-98.1281111,0,1
+5747311,Reimers Ranch Spring 1,,,Hill Country,30.3646361,-98.1255472,0,2
+5747313,Johannsen- MW1,,,Hill Country,30.3374139,-98.1322722,0,5
+5747314,Johannsen- MW2,,,Hill Country,30.334648,-98.132552,0,5
+5747314 Rep,Johannsen- MW2 (5747314 Rep),,,Hill Country,30.334648,-98.132552,0,1
+5747316,Buddy's RV Park Well,,,Hill Country,30.3342833,-98.1311583,0,2
+5747318,Hamilton Pool Spring,,,Hill Country,30.3419694,-98.1268722,0,2
+5747602,Tom Hegemier Well,,,Hill Country,30.306667,-98.127222,0,5
+5747602 Rep,Tom Hegemier Well (5747602 Rep),,,Hill Country,30.306667,-98.127222,0,1
+5748505,Mike Murphy Well,,,Hill Country,30.2964722,-98.072075,0,5
+5748505 Rep,Mike Murphy well,,,Hill Country,30.2964722,-98.072075,0,1
+5748608,Burer Well,,,Hill Country,30.3081639,-98.0161528,0,2
+5748705,Red Oaks Ranch Well,,,Hill Country,30.282778,-98.103611,0,1
+Ackeren,Van Ackeren Well,,,Hill Country,30.269778,-98.023556,0,4
+DHP,Deadmans Hole Pool,,,Hill Country,30.31617,-98.1742,0,2
+DHSU,Deadmans Hole Stream Upper,,,Hill Country,30.31599,-98.1737,0,5
+EC CP,Elder Creek Convergence Pool,,,Hill Country,30.33276,-98.14047,0,22
+EC CS,Elder Creek Convergence Stream,,,Hill Country,30.33276,-98.14047,0,19
+EC Head,Elder Creek Head,,,Hill Country,30.33169,-98.13961,0,21
+EC S1,Elder Creek Spring 1,,,Hill Country,30.33167,-98.13952,0,22
+EC S2,Elder Creek Spring 2,,,Hill Country,30.33159,-98.13998,0,21
+Farm Well,Farm Well,,,Hill Country,,,0,2
+PLT,Pedernales La Tierra,,,Hill Country,30.33407,-98.1393,0,1
+PS,Pig Spring,,,Hill Country,30.33291,-98.1414,0,22
+PW-1,Private Well 1,,,Hill Country,,,0,2
+PW-2,Private Well 2,,,Hill Country,,,0,2
+PW-3,Private Well 3,,,Hill Country,,,0,1
+Ped Ham,Pedernales Hammetts Crossing,,,Hill Country,30.339818,-98.138942,0,12
+Ped LT,Pedernales La Tierra,,,Hill Country,30.339818,-98.138942,0,1
+RCN Bath,Roy Creek North Bath,,,Hill Country,30.31999,-98.1473,0,10
+RCN CS1,Roy Creek North Comma Springs 1,,,Hill Country,30.3298,-98.1472,0,21
+RCN CS2,Roy Creek North Comma Springs 2,,,Hill Country,30.328883,-98.14743,0,18
+RCN W1,Roy Creek North Water 1,,,Hill Country,30.3218,-98.1475,0,22
+RCN W3,Roy Creek North Water 3,,,Hill Country,30.3246,-98.1475,0,20
+RCN W3 Rep,Roy Creek North Water 3,,,Hill Country,30.315297,-98.151306,0,1
+RCS LDS,Roy Creek South Little Deadmans Spring,,,Hill Country,30.3048119,-98.1487025,0,11
+RCS Resurgence 1,Roy Creek South Resurgence 1,,,Hill Country,30.31536,-98.15244,0,5
+RCS Road,Roy Creek South Road,,,Hill Country,30.315297,-98.151306,0,12
+RCS TB,Roy Creek South Trail Bridge,,,Hill Country,30.306439,-98.152079,0,6
+RCS Top,Roy Creek South Top,,,Hill Country,30.3050571,-98.1490672,0,7
+Reimers MW #2,Reimers MW #2,,,Hill Country,30.337934,-98.1289,0,1
+WCS,Westcave Spring,,,Hill Country,30.340834,-98.143334,0,4
+UWTP,Ullrich Water Treatment Plant - City Water (treated),Ullrich Water Treatment Plant - City Water (treated),,Little Bee Creek,30.29672,-97.78808,1,11
+MW-8,Austin Tap Water from Residence 8,Austin Tap Water from Residence 8,,Little Walnut Creek,30.31978,-97.68219,1,6
+LR-1,Llano River - Llano County Road 103,Llano River - Llano County Road 103,,Llano River,30.71223,-98.88559,1,2
+LR-2,"Llano River - Hwy 71, 16 Bridge, Llano, TX","Llano River - Hwy 71, 16 Bridge, Llano, TX",,Llano River,30.75403,-98.67571,1,2
+1S29O,1S29O,1S29O,Irrigated Soil -- Krum Clay,Onion Creek,,,1,3
+1S31O,1S31O,1S31O,Unirrigated Soil -- Oakalla,Onion Creek,,,1,3
+1S32O,1S32O,1S32O,Irrigated Soil -- Oakalla,Onion Creek,,,1,3
+1S33O,1S33O,1S33O,Unirrigated Soil -- Oakalla,Onion Creek,,,1,3
+EFDM,Edwards Limestone - Dolomite Mbr. - Acetic Dissolution,Edwards Limestone - Dolomite Mbr. - Acetic Dissolution,,Onion Creek,30.05331,-97.96774,1,1
+EFKM,Edwards Limestone - Kirschberg Mbr. - Acetic Acid Diss.,Edwards Limestone - Kirschberg Mbr. - Acetic Acid Diss.,,Onion Creek,30.05603,-97.93406,1,2
+GF,Georgetown Fm. - Acetic Dissolution,Georgetown Fm. - Acetic Dissolution,,Onion Creek,30.07658,-97.86439,1,1
+GRF3,Upper Glen Rose Fm. (C.R. 220 Roadcut) - Acetic Dissolution,Upper Glen Rose Fm. (C.R. 220 Roadcut) - Acetic Dissolution,,Onion Creek,30.13277,-98.16216,1,1
+GRF4,Upper Glen Rose Fm. (Pursley Rd. Low H2O Crossing - Sample Site OC1) - Acetic Dissolution,Upper Glen Rose Fm. (Pursley Rd. Low H2O Crossing - Sample Site OC1) - Acetic Dissolution,,Onion Creek,30.17513,-98.18884,1,1
+MW-10,City of Buda Tap Water from Business 1,City of Buda Tap Water from Business 1,,Onion Creek,30.08633,-97.82127,1,6
+MW-13,"City of Dripping Springs Tap Water
+from Business 1","City of Dripping Springs Tap Water
+from Business 1",,Onion Creek,30.19175,-98.08319,1,1
+MW10-100803-UF,MW10-100803-UF,MW10-100803-UF,Municipal Supply--Buda,Onion Creek,,,2,0
+OC-C,Onion Creek Composite of Soil Samples,Onion Creek Composite of Soil Samples,,Onion Creek,,,1,0
+OC-S1,North Onion Creek at Pursley Rd. - SOIL,North Onion Creek at Pursley Rd. - SOIL,,Onion Creek,30.17608,-98.18916,1,1
+OC-S2,South Onion Creek at County Road 220 - SOIL,South Onion Creek at County Road 220 - SOIL,,Onion Creek,30.13707,-98.15875,1,1
+OC-S3,Onion Creek at FM150 and Rd T Intersection - SOIL,Onion Creek at FM150 and Rd T Intersection - SOIL,,Onion Creek,30.15957,-98.06794,1,1
+OC-S4,Onion Creek at Walnut Bend Sink - SOIL,Onion Creek at Walnut Bend Sink - SOIL,,Onion Creek,30.06053,-97.97728,1,1
+OC-S5,Onion Creek at 967 Bridge - SOIL,Onion Creek at 967 Bridge - SOIL,,Onion Creek,30.08585,-97.8476,1,1
+OC-S6,Onion Creek at Hwy 71 - SOIL,Onion Creek at Hwy 71 - SOIL,,Onion Creek,30.18817,-97.61819,1,1
+OC-SX,Onion Creek on Sky Ranch above Kirschberg - Terra Rosa - SOIL,Onion Creek on Sky Ranch above Kirschberg - Terra Rosa - SOIL,,Onion Creek,,,1,1
+ONC-0,"Not samples, used as head","Not samples, used as head",Reference,Onion Creek,30.134958333333334,-98.2832,1,0
+ONC-1,North Onion Creek At Pursley Rd. (CR 198) Low Water Creek,North Onion Creek At Pursley Rd. (CR 198) Low Water Creek,Stream Water,Onion Creek,30.1757777777778,-98.18933333333334,4,17
+ONC-10,Onion Creek on Sky Ranch - Natural Bridge,Onion Creek on Sky Ranch - Natural Bridge,Stream Water,Onion Creek,30.05872,-97.97625,3,7
+ONC-11,Onion Creek on Sky Ranch - Cypress Below Dam,Onion Creek on Sky Ranch - Cypress Below Dam,Stream Water,Onion Creek,30.05292,-97.96769,3,7
+ONC-12,Onion Creek on Sky Ranch - 100 yds downstream of crossing,Onion Creek on Sky Ranch - 100 yds downstream of crossing,Stream Water,Onion Creek,30.05189,-97.95825,3,4
+ONC-13,Onion Creek on Sky Ranch - Cliff Bend,Onion Creek on Sky Ranch - Cliff Bend,Stream Water,Onion Creek,30.05072,-97.93764,3,7
+ONC-14,Onion Creek at Inn Above Onion Creek (IAOC) - 20 yds upstream of the jeep low water crossing,Onion Creek at Inn Above Onion Creek (IAOC) - 20 yds upstream of the jeep low water crossing,Stream Water,Onion Creek,30.06183,-97.92628,3,10
+ONC-15,Onion Creek at Ruby Ranch Rd. Bridge - 10 yards upstream - 2 yards off of South Bank,Onion Creek at Ruby Ranch Rd. Bridge - 10 yards upstream - 2 yards off of South Bank,Stream Water,Onion Creek,30.07544,-97.91775,4,18
+ONC-16,Onion Creek at FM 1626 Bridge,Onion Creek at FM 1626 Bridge,Stream Water,Onion Creek,30.06858,-97.87389,3,16
+ONC-17,"Onion Creek a Antioch Cave Riffle - Barton Springs/ Edwards Underground Aquifer District Property - 
+2 yards above riffle","Onion Creek a Antioch Cave Riffle - Barton Springs/ Edwards Underground Aquifer District Property - 
+2 yards above riffle",Stream Water,Onion Creek,30.076414710683057,-97.8643117081767,3,4
+ONC-18,Onion Creek at FM 967 Bridge at northern dead end of Cole Springs Road -main channel,Onion Creek at FM 967 Bridge at northern dead end of Cole Springs Road -main channel,Stream Water,Onion Creek,30.08585,-97.84839,4,5
+ONC-19,Onion Creek at Twin Creek Rd ~60m upstream of old bridge,Onion Creek at Twin Creek Rd ~60m upstream of old bridge,Stream Water,Onion Creek,30.12592,-97.82183,4,37
+ONC-19.8,Green Belt?,Green Belt?,Stream Water,Onion Creek,30.164861111111108,-97.75136111111111,2,3
+ONC-2,North Onion Creek At Creek Rd. Low Water Bridge,North Onion Creek At Creek Rd. Low Water Bridge,Stream Water,Onion Creek,30.18753,-98.11569,3,11
+ONC-20,Onion Creek at William Cannon Dr. beneath West bound bridge,Onion Creek at William Cannon Dr. beneath West bound bridge,Stream Water,Onion Creek,30.17817,-97.745,6,27
+ONC-21,Onion Creek at McKinney Falls - 15 yds upstream of Falls,Onion Creek at McKinney Falls - 15 yds upstream of Falls,Stream Water,Onion Creek,30.18477,-97.72572,4,45
+ONC-21.1,Downs Stream McKinney Falls,Downs Stream McKinney Falls,Stream Water,Onion Creek,,,2,3
+ONC-22,Onion Creek at Highway 183 Beneath South bound bridge,Onion Creek at Highway 183 Beneath South bound bridge,Stream Water,Onion Creek,30.17792,-97.68922,3,12
+ONC-23,Onion Creek at Highway 71 beneath East bound bridge,Onion Creek at Highway 71 beneath East bound bridge,Stream Water,Onion Creek,30.18933,-97.6185,3,6
+ONC-3T,"Tributary, South Onion Creek at most western Bridge before 198 and 220 juncture","Tributary, South Onion Creek at most western Bridge before 198 and 220 juncture",Stream Water,Onion Creek,30.13742,-98.15847,2,4
+ONC-4T,"Tributary, South Onion Creek at Hwy 12 Bridge","Tributary, South Onion Creek at Hwy 12 Bridge",Stream Water,Onion Creek,30.14033,-98.08825,3,7
+ONC-5,Onion Creek at 1826 Bridge by Salt Lick,Onion Creek at 1826 Bridge by Salt Lick,Stream Water,Onion Creek,30.13119,-98.01619,6,33
+ONC-6,Onion Creek Bend at 150 - North Half,Onion Creek Bend at 150 - North Half,Stream Water,Onion Creek,30.08489,-98.01333,4,19
+ONC-7,Onion Creek Bend at 150 - South Half,Onion Creek Bend at 150 - South Half,Stream Water,Onion Creek,30.08331,-98.00822,3,5
+ONC-8,Onion Creek on Sky Ranch - ~20 m upstream from Walnut Bend Sink,Onion Creek on Sky Ranch - ~20 m upstream from Walnut Bend Sink,Stream Water,Onion Creek,30.06053,-97.97728,3,6
+ONC-9,Onion Creek on Sky Ranch - Walnut Bend Sink,Onion Creek on Sky Ranch - Walnut Bend Sink,Stream Water,Onion Creek,30.0605,-97.97708,3,7
+ONC19.1T,Onion Creek in Onion Creek Park just south of Katydid Lane - ~60m Upstream crossing from the 'dead hawk tree',Onion Creek in Onion Creek Park just south of Katydid Lane - ~60m Upstream crossing from the 'dead hawk tree',,Onion Creek,,,1,1
+ONC19.2T,Onion Creek in Onion Creek Park just south of Katdid Lane - By large cypress tree,Onion Creek in Onion Creek Park just south of Katdid Lane - By large cypress tree,,Onion Creek,,,1,1
+TapON1,TapON1,TapON1,Municipal Supply--Buda,Onion Creek,,,1,3
+TapON2,TapON2,TapON2,Municipal Supply Water,Onion Creek,,,1,3
+TapON3,TapON3,TapON3,Municipal Supply Water,Onion Creek,,,1,3
+TapON4,TapON4,TapON4,Municipal Supply Water,Onion Creek,,,1,3
+WF,Walnut Fm. - Acetic Dissolution,Walnut Fm. - Acetic Dissolution,,Onion Creek,30.06054,-97.97722,1,1
+1S15S,Unirrigated Soil -- Urban Land/Eddy,Unirrigated Soil -- Urban Land/Eddy,,Shoal Creek,,,1,3
+1S16S,1S16S,Unirrigated Soil -- Urban Land/WrightWright,Unirrigated Soil -- Urban Land/WrightWright,Shoal Creek,,,1,3
+1S39S,Irrigated Soil -- Houston/Tarrant/Urban,Irrigated Soil -- Houston/Tarrant/Urban,,Shoal Creek,,,1,3
+1S40S,Irrigated Soil -- Tarrant/Urban Land,Irrigated Soil -- Tarrant/Urban Land,,Shoal Creek,,,1,3
+DRF,Del Rio Clay - powder - NH4Ac Leach,Del Rio Clay - powder - NH4Ac Leach,,Shoal Creek,30.3133,-97.74897,1,4
+EFF,Eagle Ford Fm. - brown (tan) unit powder- NH4 Leach,Eagle Ford Fm. - brown (tan) unit powder- NH4 Leach,,Shoal Creek,30.34542,-97.74594,1,7
+GWTP,GWT-090602-45,Municipal Supply Water,Municipal Supply Water,Shoal Creek,30.26532,-97.75288,2,7
+MW-1,Austin Tap Water from Residence 1,Austin Tap Water from Residence 1,,Shoal Creek,30.37078,-97.74891,1,4
+MW-3,MW3-063003-UF,Municipal Supply Water,Municipal Supply Water,Shoal Creek,30.36164,-97.73858,2,6
+RAIN-021498,RAIN-021498,Rain,Rain,Shoal Creek,,,1,3
+RAIN-021698,RAIN-021698,Rain,Rain,Shoal Creek,,,1,3
+RAIN-022198-1702,RAIN-022198-1702,Rain,Rain,Shoal Creek,,,1,3
+RAIN-022198-1702-CR,RAIN-022198-1702-CR,Rain,Rain,Shoal Creek,,,1,3
+RAIN-022198-1740,RAIN-022198-1740,Rain,Rain,Shoal Creek,,,1,3
+RAIN-022198-1821,RAIN-022198-1821,Rain,Rain,Shoal Creek,,,1,3
+RAIN-122097,RAIN-122097,Rain,Rain,Shoal Creek,,,1,3
+SHC-0,Shoal Creek Blvd near 183,Shoal Creek Blvd near 183,Head Reference,Shoal Creek,30.374961111111112,-97.73509444444444,1,0
+SHC-1,Shoal Creek at NW District Park Concrete Dam,Shoal Creek at NW District Park Concrete Dam,Stream Water,Shoal Creek,30.34919,-97.74328,2,6
+SHC-10,Shoal Creek at 6th Street Bridge,Shoal Creek at 6th Street Bridge,Stream Water,Shoal Creek,30.270766666666667,-97.7511833333333,3,9
+SHC-11,Shoal Creek at 1st St. Bridge ~200 m upstream,Shoal Creek at 1st St. Bridge ~200 m upstream,Stream Water,Shoal Creek,30.266866666666665,-97.75045,2,6
+SHC-12,Shoal Creek at 1st St. Bridge ~30 m upstream,Shoal Creek at 1st St. Bridge ~30 m upstream,Stream Water,Shoal Creek,30.2656,-97.7511333333333,2,7
+SHC-2,Shoal Creek at Twin Oaks Road Dead End,Shoal Creek at Twin Oaks Road Dead End,Stream Water,Shoal Creek,30.34512,-97.74607,2,7
+SHC-3,Shoal Creek at 2222 Bridge ~3m downstream,Shoal Creek at 2222 Bridge ~3m downstream,Stream Water,Shoal Creek,30.33432,-97.74969,3,9
+SHC-4,Shoal Creek Upstream of Hancock Dr. Bridge,Shoal Creek Upstream of Hancock Dr. Bridge,Stream Water,Shoal Creek,30.32664,-97.74658,2,19
+SHC-5,Shoal Creek in Greenbelt on Jefferson St.- 0.25 mi. North of 38th St.,Shoal Creek in Greenbelt on Jefferson St.- 0.25 mi. North of 38th St.,Stream Water,Shoal Creek,30.31467,-97.74915,1,7
+SHC-6,Shoal Creek in Greenbelt at 34th St Bridge ~100m downstream,Shoal Creek in Greenbelt at 34th St Bridge ~100m downstream,Stream Water,Shoal Creek,30.30333,-97.74979,2,8
+SHC-6.5,Shoal Creek in 29th,Shoal Creek in 29th,Stream Water,Shoal Creek,30.297027777777778,-97.74952777777779,2,3
+SHC-7,Shoal Creek in Greenbelt - Shoal Crk Blvd and Claire Ave. Bridge,Shoal Creek in Greenbelt - Shoal Crk Blvd and Claire Ave. Bridge,Stream Water,Shoal Creek,30.29228,-97.74807,2,6
+SHC-8,Shoal Creek in Pease Park Downstream of 24th St. Bridge,Shoal Creek in Pease Park Downstream of 24th St. Bridge,Stream Water,Shoal Creek,30.28813,-97.75358,2,12
+SHC-8.1P,Storm Drain Pipe - Pease Pk Downstream of 24th Bridge,Storm Drain Pipe - Pease Pk Downstream of 24th Bridge,Pipe,Shoal Creek,30.28813,-97.75358,1,1
+SHC-9,Shoal Creek at 12th Street Bridge,Shoal Creek at 12th Street Bridge,Stream Water,Shoal Creek,30.276483333333335,-97.7501666666667,3,18
+SHC-C1,Shoal Creek Composite of Soil Samples,Shoal Creek Composite of Soil Samples,,Shoal Creek,,,1,0
+SHC-C2,Shoal Creek NEW Composite of Soil Samples - Average of all samples,Shoal Creek NEW Composite of Soil Samples - Average of all samples,,Shoal Creek,,,1,0
+SHC-S1,Shoal Creek at Twin Oaks - SOIL over Eagle Ford Shale,Shoal Creek at Twin Oaks - SOIL over Eagle Ford Shale,,Shoal Creek,30.34542,-97.74588,1,1
+SHC-S2,Shoal Creek on Greenbelt north of 35/38th St on Jefferson St - SOIL above Del Rio Clay,Shoal Creek on Greenbelt north of 35/38th St on Jefferson St - SOIL above Del Rio Clay,,Shoal Creek,30.31137,-97.74924,1,1
+SHC-S3,Shoal in Pease Park above Georgetown Fault - SOIL above Del Rio Clay,Shoal in Pease Park above Georgetown Fault - SOIL above Del Rio Clay,,Shoal Creek,30.28414,-97.75453,1,1
+SHC-S4,Shoal Creek at 1st St. Bridge - SOIL,Shoal Creek at 1st St. Bridge - SOIL,,Shoal Creek,30.26643,-97.7509,1,1
+SHC-S5,Shoal Creek on Empty Lot off of Cima Serena Dr. (just West of MOPAC),Shoal Creek on Empty Lot off of Cima Serena Dr. (just West of MOPAC),,Shoal Creek,30.37578,-97.74605,1,1
+SHC-S6,Shoal Creek on DOT Property SE of 45th and Bull Creek Rd.,Shoal Creek on DOT Property SE of 45th and Bull Creek Rd.,,Shoal Creek,30.31861,-97.75402,1,1
+SHC-S7,Shoal Creek on South Bound MOPAC Access Rd. (on top of 15ft gentle escarpment),Shoal Creek on South Bound MOPAC Access Rd. (on top of 15ft gentle escarpment),,Shoal Creek,30.34715,-97.75207,1,1
+TapSH1,TapSH1,Municipal Supply Water,Municipal Supply Water,Shoal Creek,,,1,3
+TapSH2,TapSH2,Municipal Supply Water,Municipal Supply Water,Shoal Creek,,,1,3
+TapSH3,TapSH3,Municipal Supply Water,Municipal Supply Water,Shoal Creek,,,1,3
+TapSH4,TapSH4,Municipal Supply Water,Municipal Supply Water,Shoal Creek,,,1,3
+TapSH5,TapSH5,Municipal Supply Water,Municipal Supply Water,Shoal Creek,,,1,3
+1S26SL,Irrigated Soil -- Volente,Irrigated Soil -- Volente,,Slaughter Creek,,,1,3
+1S28SL,Unirrigated Soil -- Speck,Unirrigated Soil -- Speck,,Slaughter Creek,,,1,3
+MW-6,MW6-080103-UF,Municipal Supply Water,Municipal Supply Water,Slaughter Creek,30.16269,-97.85075,2,6
+SLC-1,Slaughter Creek/Devil's Pen Creek at Weir Loop,Slaughter Creek/Devil's Pen Creek at Weir Loop,Stream Water,Slaughter Creek,30.2354,-97.92573,2,7
+SLC-2,Slaughter Creek at Young Lane,Slaughter Creek at Young Lane,Stream Water,Slaughter Creek,30.20835,-97.9126,2,8
+SLC-3T,Slaughter Creek/Unnamed Tributary at El Rey Blvd,Slaughter Creek/Unnamed Tributary at El Rey Blvd,Stream Water,Slaughter Creek,30.22227,-97.90232,2,6
+SLC-4,Slaughter Creek at 1826 Low Water Crossing on top of 5ft dam,Slaughter Creek at 1826 Low Water Crossing on top of 5ft dam,Stream Water,Slaughter Creek,30.20953,-97.9037,3,9
+SLC-5,Slaughter Creek at Escarpment Rd. Bridge,Slaughter Creek at Escarpment Rd. Bridge,Stream Water,Slaughter Creek,30.19668,-97.88033,2,6
+SLC-6,Slaughter Creek at Old San Antonio Rd. Bridge,Slaughter Creek at Old San Antonio Rd. Bridge,Stream Water,Slaughter Creek,30.15365,-97.7953,3,9
+SLC-7,Slaughter Creek at Pine Valley Dead End,Slaughter Creek at Pine Valley Dead End,Stream Water,Slaughter Creek,30.14875,-97.78472,3,9
+SLC-C,Slaughter Creek Composite of Soil Samples,Slaughter Creek Composite of Soil Samples,,Slaughter Creek,,,1,0
+SLC-S1,Slaughter Creek at Weir Loop - SOIL,Slaughter Creek at Weir Loop - SOIL,,Slaughter Creek,30.2354,-97.92573,1,1
+SLC-S2,Slaughter Creek at Escarpment Dr. - SOIL,Slaughter Creek at Escarpment Dr. - SOIL,,Slaughter Creek,30.19713,-97.88074,1,1
+SLC-S3,Slaughter Creek at Old San Antonio Rd. - SOIL,Slaughter Creek at Old San Antonio Rd. - SOIL,,Slaughter Creek,30.15375,-97.79509,1,1
+TapSL1,TapSL1,Municipal Supply Water,Municipal Supply Water,Slaughter Creek,,,1,3
+TapSL2,TapSL2,Municipal Supply Water,Municipal Supply Water,Slaughter Creek,,,1,3
+TapSL3,TapSL3,Municipal Supply Water,Municipal Supply Water,Slaughter Creek,,,1,3
+TapSL4,TapSL4,Municipal Supply Water,Municipal Supply Water,Slaughter Creek,,,1,3
+1S09W,Unirrigated Soil -- Urban Land,Unirrigated Soil -- Urban Land,,Waller Creek,,,1,3
+1S10W,1S10W,Unirrigated Soil -- Urban Land/WrightWright,Unirrigated Soil -- Urban Land/WrightWright,Waller Creek,,,1,3
+1S13W,1S13W,Irrigated Soil -- Urban Land,Irrigated Soil -- Urban Land,Waller Creek,,,1,3
+1S41W,1S41W,Irrigated Soil -- Urban Land,Irrigated Soil -- Urban Land,Waller Creek,,,1,3
+AG,Austin Group - Acetic Dissolution,Austin Group - Acetic Dissolution,,Waller Creek,30.2857,-97.73393,1,2
+CF-A,CF-A,Austin Chalk,Austin Chalk,Waller Creek,,,1,3
+CF-B,CF-B,Austin Chalk,Austin Chalk,Waller Creek,,,1,3
+GGP,Pool Water,Pool Water,,Waller Creek,,,1,3
+JTAP,JTAP,Municipal Supply Water,Municipal Supply Water,Waller Creek,,,1,12
+MW-11,Austin Tap Water from Residence 10,Austin Tap Water from Residence 10,,Waller Creek,30.3015,-97.72987,1,7
+MW-14,UT Whitaker Fields SE Drinking Fountain,UT Whitaker Fields SE Drinking Fountain,,Waller Creek,,,1,1
+MW11-090903-UF,MW-11,Municipal Supply Water,Municipal Supply Water,Waller Creek,,,2,0
+PB-B,PB-B,Austin Chalk,Austin Chalk,Waller Creek,,,1,3
+PB-C,PB-C,Austin Chalk,Austin Chalk,Waller Creek,,,1,3
+PB-δ,PB-δ,Austin Chalk,Austin Chalk,Waller Creek,,,1,3
+PB-δ REP,PB-δ REP,Austin Chalk,Austin Chalk,Waller Creek,,,1,3
+RO-1,24th Street Runoff (in front of Keys Building),24th Street Runoff (in front of Keys Building),,Waller Creek,30.2872,-97.73431,1,2
+TapWC1,TapWC1,Municipal Supply Water,Municipal Supply Water,Waller Creek,,,1,3
+TapWC2,TapWC2,Municipal Supply Water,Municipal Supply Water,Waller Creek,,,1,3
+TapWC3,TapWC3,Municipal Supply Water,Municipal Supply Water,Waller Creek,,,1,3
+TapWC4,TapWC4,Municipal Supply Water,Municipal Supply Water,Waller Creek,,,1,3
+WAC-0,No samples from here. Using St Johns Ave as head,No samples from here. Using St Johns Ave as head,Reference,Waller Creek,30.336816666666664,-97.71218055555556,1,0
+WAC-0.2,Upstream Reilly School,Upstream Reilly School,Stream,Waller Creek,30.32768611111111,-97.71783888888889,4,3
+WAC-0.4,Downstream Reilly School,Downstream Reilly School,Stream,Waller Creek,30.327316666666665,-97.71764444444445,6,42
+WAC-0.6,Upstream IM Fields,Upstream IM Fields,Stream,Waller Creek,30.316225,-97.72508333333333,3,3
+WAC-0.8,"Downstream IM Fields, south of Archery Fields near 46th","Downstream IM Fields, south of Archery Fields near 46th",Stream,Waller Creek,30.311644444444447,-97.72701388888889,3,6
+WAC-1,Shipe Park. Downstream bridge over Avenue G Waller Creek at Ave. G Bridge - 15m downstream,Shipe Park. Downstream bridge over Avenue G Waller Creek at Ave. G Bridge - 15m downstream,Stream,Waller Creek,30.307080555555558,-97.72640277777778,6,47
+WAC-10,Waller Creek at Beneath Cesar Chavez Bridge,Waller Creek at Beneath Cesar Chavez Bridge,Stream,Waller Creek,30.262069444444446,-97.73926944444445,4,7
+WAC-2,"Upstream Hancock Golf Course, East Fork of Waller Creek at 41st St.","Upstream Hancock Golf Course, East Fork of Waller Creek at 41st St.",Stream,Waller Creek,30.300558333333335,-97.72424722222222,4,12
+WAC-2.5,Downstream Hancock Golf Course,Downstream Hancock Golf Course,Stream,Waller Creek,30.297811111111113,-97.72716666666666,5,57
+WAC-3,Harris Av East Fork of Waller Creek at Harris Ave.,Harris Av East Fork of Waller Creek at Harris Ave.,Stream,Waller Creek,30.294380555555556,-97.7281,3,9
+WAC-3.5,"Eastwoods Park, South of pedestrian bridge","Eastwoods Park, South of pedestrian bridge",Stream,Waller Creek,30.290155555555557,-97.73119722222222,4,6
+WAC-4T,Presbiterian Seminar West Fork of Waller Creek Beneath Pres. Seminary Foot Bridge,Presbiterian Seminar West Fork of Waller Creek Beneath Pres. Seminary Foot Bridge,Tributary,Waller Creek,30.293200000000002,-97.73813055555556,3,9
+WAC-5,Waller Creek at 24th St. Bridge ~30m Downstream,Waller Creek at 24th St. Bridge ~30m Downstream,Stream,Waller Creek,30.28673888888889,-97.73408055555555,3,18
+WAC-6,Waller @ UT Gaging Station Waller Creek at UT Gaging Station 1 meter above 'V' in weir,Waller @ UT Gaging Station Waller Creek at UT Gaging Station 1 meter above 'V' in weir,Stream,Waller Creek,30.285719444444446,-97.73393888888889,7,338
+WAC-6.1,Under 23rd St bridge,Under 23rd St bridge,Stream,Waller Creek,30.285422222222223,-97.733975,5,94
+WAC-6.1P,Storm Drain 3m upstream of 23rd St. Bridge - East Bank,Storm Drain 3m upstream of 23rd St. Bridge - East Bank,Pipe outfall,Waller Creek,30.28562777777778,-97.7338,5,74
+WAC-6.3P,"UT CLA Pipe, Right Bank","UT CLA Pipe, Right Bank",Pipe outfall,Waller Creek,30.284602777777778,-97.73514722222222,2,19
+WAC-6.3SP,Underneath UT CLA Pipe,Underneath UT CLA Pipe,Spring,Waller Creek,30.284602777777778,-97.73514722222222,4,4
+WAC-6.5P,downstream of bridge near Clark Field,downstream of bridge near Clark Field,Pipe outfall,Waller Creek,30.281169444444444,-97.73363888888889,3,28
+WAC-6.8,Waller Creek at 15th St. Bridge  ~50m upstream,Waller Creek at 15th St. Bridge  ~50m upstream,Stream,Waller Creek,30.276144444444444,-97.73490555555556,4,9
+WAC-7,Waller Creek at 15th St. Bridge  ~80m downstream,Waller Creek at 15th St. Bridge  ~80m downstream,Stream,Waller Creek,30.27496111111111,-97.73541944444445,1,64
+WAC-8.4,12th,,Stream,Waller Creek,30.27227222222222,-97.73564444444445,3,21
+WAC-8P,Storm Drain DS 15th,Storm Drain DS 15th,Pipe outfall,Waller Creek,30.27481111111111,-97.73538055555555,2,4
+WAC-9,Waller Creek at 9th St. Bridge ~7m downstream,Waller Creek at 9th St. Bridge ~7m downstream,Stream,Waller Creek,30.26881111111111,-97.73513055555556,2,5
+WAC-9.6,upstream of 3rd St,upstream of 3rd St,Stream,Waller Creek,30.263177777777777,-97.73641944444445,3,27
+WAC-C,Waller Creek Composite of Soil Samples,Waller Creek Composite of Soil Samples,,Waller Creek,,,1,0
+WAC-S1,Waller Creek at Ave. G Bridge - SOIL,Waller Creek at Ave. G Bridge - SOIL,,Waller Creek,30.30719,-97.72671,1,1
+WAC-S2,Waller Creek in Eastwoods Park - SOIL,Waller Creek in Eastwoods Park - SOIL,,Waller Creek,30.291,-97.73079,1,1
+WAC-S3,Waller Creek at Cesar Chavez Bridge - SOIL,Waller Creek at Cesar Chavez Bridge - SOIL,,Waller Creek,30.26185,-97.73947,1,1
+WAC-S4,Waller Creek at SW Corner of 26th and Red River - LBJ Library - SOIL,Waller Creek at SW Corner of 26th and Red River - LBJ Library - SOIL,,Waller Creek,30.2872,-97.72758,1,1
+WAC-S4b,Waller Creek at SW Corner of 26th and Red River - LBJ Library - SOIL - DI H2O Leach (Weight Adjusted),Waller Creek at SW Corner of 26th and Red River - LBJ Library - SOIL - DI H2O Leach (Weight Adjusted),,Waller Creek,30.2872,-97.72758,1,1
+WAC-S5,Waller Creek on Texas State Hospital Grounds - SOIL,Waller Creek on Texas State Hospital Grounds - SOIL,,Waller Creek,30.31201,-97.73797,1,1
+WAC-S6,West fork Waller Creek by Willow #7 near Speedway - SOIL,West fork Waller Creek by Willow #7 near Speedway - SOIL,,Waller Creek,30.29234,-97.73608,1,1
+WAC-S7,"Waller Creek on the east bank, about 30 m south of 24th St, next to willow # 13 - SOIL","Waller Creek on the east bank, about 30 m south of 24th St, next to willow # 13 - SOIL",,Waller Creek,30.2866,-97.73395,1,1
+WAC-S8,West Waller Creek behind UT ETC building at Cut Tree Site - SOIL,West Waller Creek behind UT ETC building at Cut Tree Site - SOIL,,Waller Creek,30.26977,-97.73473,1,1
+WC-1A,WC-1A,Austin Chalk,Austin Chalk,Waller Creek,,,1,3
+WC-1B,WC-1B,Austin Chalk,Austin Chalk,Waller Creek,,,1,3
+WC-1C,WC-1C,Austin Chalk,Austin Chalk,Waller Creek,,,1,3
+1S22W,Unirrigated Soil -- Tarrant,Unirrigated Soil -- Tarrant,,Williamson Creek,,,1,3
+1S24W,Irrigated Soil -- Lewisville,Irrigated Soil -- Lewisville,,Williamson Creek,,,1,3
+EF,Edwards Limestone - Mbr. not determined  - Acetic Dissolution,Edwards Limestone - Mbr. not determined  - Acetic Dissolution,,Williamson Creek,30.23401,-97.85759,1,1
+MW-7,MW7-081703-UF,Municipal Supply Water,Municipal Supply Water,Williamson Creek,30.23333,-97.85222,2,6
+TapWL1,TapWL1,Municipal Supply Water,Municipal Supply Water,Williamson Creek,,,1,3
+TapWL2,TapWL2,Municipal Supply Water,Municipal Supply Water,Williamson Creek,,,1,3
+TapWL3,TapWL3,Municipal Supply Water,Municipal Supply Water,Williamson Creek,,,1,3
+TapWL4,TapWL4,Municipal Supply Water,Municipal Supply Water,Williamson Creek,,,1,3
+TapWL5,TapWL5,Municipal Supply Water,Municipal Supply Water,Williamson Creek,,,1,3
+WC-6.2,Williamson Creek at East Stassney Ln Bridge .25 miles from I-35,Williamson Creek at East Stassney Ln Bridge .25 miles from I-35,Stream Water,Williamson Creek,30.196194444444444,-97.7598611111111,2,3
+WIC-0,Head reference at Wier Loop Rd,Head reference at Wier Loop Rd,Head Reference,Williamson Creek,30.246444444444446,-97.91980555555556,1,0
+WIC-1,Williamson Creek at Mowinkle Drive,Williamson Creek at Mowinkle Drive,Stream Water,Williamson Creek,30.2423,-97.90682,2,8
+WIC-2,Williamson Creek at Silvermine,Williamson Creek at Silvermine,Stream Water,Williamson Creek,30.24555,-97.88898,4,9
+WIC-3,Williamson Creek at Joe Tanner Rd. Crossing #21,Williamson Creek at Joe Tanner Rd. Crossing #21,Stream Water,Williamson Creek,30.23395,-97.85751,3,9
+WIC-4,Williamson Creek at Manchaca Bridge,Williamson Creek at Manchaca Bridge,Stream Water,Williamson Creek,30.2212,-97.79353,2,6
+WIC-5,Williamson Creek at 1st Street Bridge,Williamson Creek at 1st Street Bridge,Stream Water,Williamson Creek,30.21414,-97.77694,3,16
+WIC-6,Williamson Creek beneath I-35 Bridge,Williamson Creek beneath I-35 Bridge,Stream Water,Williamson Creek,30.20159,-97.76122,2,6
+WIC-7,Williamson Creek at Pleasant Valley Bridge,Williamson Creek at Pleasant Valley Bridge,Stream Water,Williamson Creek,30.18196,-97.74644,4,6
+WIC-7.1,Williamson Creek downstream of Pleasant Valley Bridge,Williamson Creek downstream of Pleasant Valley Bridge,Stream Water,Williamson Creek,30.181319,-97.746279,3,0
+WIC-7.3,"Dove Springs District Park, ~50 m upstream of small golf creek tributary","Dove Springs District Park, ~50 m upstream of small golf creek tributary",Stream Water,Williamson Creek,30.185297,-97.739365,2,0
+WIC-7.4,"Dove Springs District Park, downstream of small golf creek tributary","Dove Springs District Park, downstream of small golf creek tributary",Stream Water,Williamson Creek,30.18421,-97.739365,2,0
+WIC-8,Williamson Creek at Jimmy Clay Rd.,Williamson Creek at Jimmy Clay Rd.,Stream Water,Williamson Creek,30.18946,-97.73308,3,9
+WIC-C,Williamson Creek Composite of Soil Samples,Williamson Creek Composite of Soil Samples,,Williamson Creek,,,1,1
+WIC-S1,Williamson Creek at Mowinkle Dr. - SOIL,Williamson Creek at Mowinkle Dr. - SOIL,,Williamson Creek,30.2423,-97.90682,1,1
+WIC-S2,Williamson Creek at 1st St. Bridge - SOIL,Williamson Creek at 1st St. Bridge - SOIL,,Williamson Creek,30.21414,-97.77694,1,1
+WIC-S3,Williamson Creek at Jimmy Clay Rd. - SOIL,Williamson Creek at Jimmy Clay Rd. - SOIL,,Williamson Creek,30.18948,-97.733,1,1

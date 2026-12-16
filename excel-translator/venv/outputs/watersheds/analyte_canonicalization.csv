@@ -1,0 +1,213 @@
+raw_analyte,count,action,canonical,species,medium,unit,group_size
+sr87_sr86,1271,merge,87Sr/86Sr,,,ratio,3
+87sr_86sr_ratio2,218,merge,87Sr/86Sr,,,ratio,3
+87sr_86sr,12,merge,87Sr/86Sr,,,ratio,3
+88sr_84sr_ratio,212,merge,88Sr/84Sr,,,ratio,1
+ag_ppb,378,merge,AG,ag,water,ppb,1
+al_ppb,879,merge,AL,al,water,ppb,1
+al_ppb_ng_g,217,merge,AL (solid),al,solid,ng/g,1
+as_ppb,1105,merge,AS,as,water,ppb,1
+as_ppb_ng_g,153,merge,AS (solid),as,solid,ng/g,1
+b_ppb,871,merge,B,b,water,ppb,1
+ba_ppb,1130,merge,BA,ba,water,ppb,1
+ba_ppb_ng_g,254,merge,BA (solid),ba,solid,ng/g,1
+bi_ppb,409,merge,BI,bi,water,ppb,1
+br_ppm,482,merge,BR,br,water,ppm,2
+bromide_ppm,15,merge,BR,br,water,ppm,2
+br_ppm_ug_g,135,merge,BR (solid),br,solid,ug/g,1
+ca_mgl,2451,merge,CA,ca,water,mg/L,6
+ca_meq,1726,merge,CA,ca,water,meq/L,6
+ca_mmol,1673,merge,CA,ca,water,mmol/L,6
+ca_molar,1673,merge,CA,ca,water,mol/L,6
+ca_ppm,80,merge,CA,ca,water,ppm,6
+ca_meq_l,17,merge,CA,ca,water,meq/L,6
+ca_ppm_ug_g,254,merge,CA (solid),ca,solid,ug/g,1
+cd_ppb,421,merge,CD,cd,water,ppb,1
+cl_mgl,2039,merge,CL,cl,water,mg/L,7
+cl_meq,1582,merge,CL,cl,water,meq/L,7
+cl_mmol,1529,merge,CL,cl,water,mmol/L,7
+cl_molar,1529,merge,CL,cl,water,mol/L,7
+cl_ppm,70,merge,CL,cl,water,ppm,7
+cl_meq_l,17,merge,CL,cl,water,meq/L,7
+chloride_ppm,15,merge,CL,cl,water,ppm,7
+cl_ppm_ug_g,142,merge,CL (solid),cl,solid,ug/g,1
+co_ppb,775,merge,CO,co,water,ppb,1
+co_ppb_ng_g,129,merge,CO (solid),co,solid,ng/g,1
+cr_ppb,720,merge,CR,cr,water,ppb,1
+cr_ppb_ng_g,137,merge,CR (solid),cr,solid,ng/g,1
+cs_ppb,442,merge,CS,cs,water,ppb,1
+cu_ppb,1172,merge,CU,cu,water,ppb,1
+cu_ppb_ng_g,205,merge,CU (solid),cu,solid,ng/g,1
+f_mgl,1894,merge,F,f,water,mg/L,6
+f_meq,1529,merge,F,f,water,meq/L,6
+f_mmol,1529,merge,F,f,water,mmol/L,6
+f_molar,1529,merge,F,f,water,mol/L,6
+f_ppm,75,merge,F,f,water,ppm,6
+fluoride_ppm,10,merge,F,f,water,ppm,6
+f_ppm_ug_g,132,merge,F (solid),f,solid,ug/g,1
+fe_ppb,1243,merge,FE,fe,water,ppb,1
+fe_ppb_ng_g,254,merge,FE (solid),fe,solid,ng/g,1
+hco3_mgl,2317,merge,HCO3,hco3,water,mg/L,8
+hco3_meq,1580,merge,HCO3,hco3,water,meq/L,8
+hco3_mmol,1527,merge,HCO3,hco3,water,mmol/L,8
+hco3_molar,1527,merge,HCO3,hco3,water,mol/L,8
+bicarbonate_mgl,70,merge,HCO3,hco3,water,mg/L,8
+bicarbonate,21,merge,HCO3,hco3,,mg/L,8
+hco3_meq_l,17,merge,HCO3,hco3,water,meq/L,8
+bicarbonate_mg_l,10,merge,HCO3,hco3,water,mg/L,8
+k_mgl,2449,merge,K,k,water,mg/L,6
+k_meq,1675,merge,K,k,water,meq/L,6
+k_mmol,1675,merge,K,k,water,mmol/L,6
+k_molar,1675,merge,K,k,water,mol/L,6
+k_ppm,80,merge,K,k,water,ppm,6
+k_meq_l,17,merge,K,k,water,meq/L,6
+k_ppm_ug_g,254,merge,K (solid),k,solid,ug/g,1
+li_ppb,1136,merge,LI,li,water,ppb,1
+li_ppb_ng_g,133,merge,LI (solid),li,solid,ng/g,1
+mg_mgl,2449,merge,MG,mg,water,mg/L,6
+mg_meq,1726,merge,MG,mg,water,meq/L,6
+mg_mmol,1673,merge,MG,mg,water,mmol/L,6
+mg_molar,1673,merge,MG,mg,water,mol/L,6
+mg_ppm,80,merge,MG,mg,water,ppm,6
+mg_meq_l,17,merge,MG,mg,water,meq/L,6
+mg_ppm_ug_g,254,merge,MG (solid),mg,solid,ug/g,1
+mn_ppb,1217,merge,MN,mn,water,ppb,1
+mn_ppb_ng_g,253,merge,MN (solid),mn,solid,ng/g,1
+mo_ppb,520,merge,MO,mo,water,ppb,1
+mo_ppb_ng_g,142,merge,MO (solid),mo,solid,ng/g,1
+na_mgl,2443,merge,NA,na,water,mg/L,6
+na_meq,1675,merge,NA,na,water,meq/L,6
+na_mmol,1675,merge,NA,na,water,mmol/L,6
+na_molar,1675,merge,NA,na,water,mol/L,6
+na_ppm,80,merge,NA,na,water,ppm,6
+na_meq_l,17,merge,NA,na,water,meq/L,6
+na_ppm_ug_g,254,merge,NA (solid),na,solid,ug/g,1
+ni_ppb,1193,merge,NI,ni,water,ppb,1
+ni_ppb_ng_g,157,merge,NI (solid),ni,solid,ng/g,1
+no2_ppm,238,merge,NO2,no2,water,ppm,2
+nitrite_ppm,15,merge,NO2,no2,water,ppm,2
+no2_ppm_ug_g,11,merge,NO2 (solid),no2,solid,ug/g,1
+no3_mgl,1786,merge,NO3,no3,water,mg/L,6
+no3_meq,1529,merge,NO3,no3,water,meq/L,6
+no3_mmol,1529,merge,NO3,no3,water,mmol/L,6
+no3_molar,1529,merge,NO3,no3,water,mol/L,6
+no3_ppm,70,merge,NO3,no3,water,ppm,6
+nitrate_ppm,15,merge,NO3,no3,water,ppm,6
+no3_ppm_ug_g,114,merge,NO3 (solid),no3,solid,ug/g,1
+p_ppb,866,merge,P,p,water,ppb,1
+p_ppb_ng_g,67,merge,P (solid),p,solid,ng/g,1
+pb_ppb,906,merge,PB,pb,water,ppb,1
+pb_ppb_ng_g,205,merge,PB (solid),pb,solid,ng/g,1
+po4_ppm,358,merge,PO4,po4,water,ppm,2
+phosphate_ppm,15,merge,PO4,po4,water,ppm,2
+po4_ppm_ug_g,46,merge,PO4 (solid),po4,solid,ug/g,1
+rb_ppb,851,merge,RB,rb,water,ppb,1
+rb_ppb_ng_g,157,merge,RB (solid),rb,solid,ng/g,1
+sb_ppb,589,merge,SB,sb,water,ppb,1
+se_ppb,745,merge,SE,se,water,ppb,1
+se_ppb_ng_g,123,merge,SE (solid),se,solid,ng/g,1
+si_ppb,1158,merge,SI,si,water,ppb,2
+si_ppm,80,merge,SI,si,water,ppm,2
+si_ppm_ug_g,250,merge,SI (solid),si,solid,ug/g,1
+sn_ppb,397,merge,SN,sn,water,ppb,1
+so4_mgl,2037,merge,SO4,so4,water,mg/L,7
+so4_meq,1582,merge,SO4,so4,water,meq/L,7
+so4_mmol,1529,merge,SO4,so4,water,mmol/L,7
+so4_molar,1529,merge,SO4,so4,water,mol/L,7
+so4_ppm,70,merge,SO4,so4,water,ppm,7
+so4_meq_l,17,merge,SO4,so4,water,meq/L,7
+sulfate_ppm,15,merge,SO4,so4,water,ppm,7
+so4_ppm_ug_g,142,merge,SO4 (solid),so4,solid,ug/g,1
+sr_mgl,2417,merge,SR,sr,water,mg/L,5
+sr_meq,1673,merge,SR,sr,water,meq/L,5
+sr_mmol,1673,merge,SR,sr,water,mmol/L,5
+sr_molar,1673,merge,SR,sr,water,mol/L,5
+sr_ppb,80,merge,SR,sr,water,ppb,5
+sr_ppb_ng_g,254,merge,SR (solid),sr,solid,ng/g,1
+th_ppb,397,merge,TH,th,water,ppb,1
+ti_ppb,738,merge,TI,ti,water,ppb,1
+tl_ppb,419,merge,TL,tl,water,ppb,1
+u_ppb,929,merge,U,u,water,ppb,1
+u_ppb_ng_g,226,merge,U (solid),u,solid,ng/g,1
+v_ppb,851,merge,V,v,water,ppb,1
+v_ppb_ng_g,143,merge,V (solid),v,solid,ng/g,1
+zn_ppb,981,merge,ZN,zn,water,ppb,1
+zn_ppb_ng_g,185,merge,ZN (solid),zn,solid,ng/g,1
+zr_ppb,577,merge,ZR,zr,water,ppb,1
+2_standard_error,218,keep,2_standard_error,,,,
+2se_a,207,keep,2se_a,,,,
+2se_b,169,keep,2se_b,,,,
+al_icp,17,keep,al_icp,,,,
+alkalinity_mgl,196,keep,alkalinity_mgl,,water,mg/L,
+aqua_chem_total_charge_balance,135,keep,aqua_chem_total_charge_balance,,,,
+as_icp,17,keep,as_icp,,,,
+b_icp,17,keep,b_icp,,,,
+ba_mg_milli_molar_x1000,236,keep,ba_mg_milli_molar_x1000,,,,
+ba_sr_milli_molar,247,keep,ba_sr_milli_molar,,,,
+ca_hco3,1,keep,ca_hco3,,,,
+ca_hco3_na_cl_milli_molar,207,keep,ca_hco3_na_cl_milli_molar,,,,
+ca_hco3_sum,46,keep,ca_hco3_sum,,,,
+ca_hco3_t_d_s,138,keep,ca_hco3_t_d_s,,,,
+ca_icp,18,keep,ca_icp,,,,
+ca_mg,1,keep,ca_mg,,,,
+ca_mg_milli_molar,247,keep,ca_mg_milli_molar,,,,
+ca_mg_ratio,53,keep,ca_mg_ratio,,,,
+ca_na_milli_molar,246,keep,ca_na_milli_molar,,,,
+ca_rel,48,keep,ca_rel,,,,
+ca_sr_milli_molar,247,keep,ca_sr_milli_molar,,,,
+caffeine_ngl,33,keep,caffeine_ngl,,,,
+caffeine_ppm,31,keep,caffeine_ppm,,,,
+calc_ulated_total_charge_balance,156,keep,calc_ulated_total_charge_balance,,,,
+charge_balance,32,keep,charge_balance,,,,
+charge_balance_pct,1505,keep,charge_balance_pct,,,,
+cl_rel,48,keep,cl_rel,,,,
+clo3_ppm_ug_g,18,keep,clo3_ppm_ug_g,,solid,ug/g,
+cu_icp,17,keep,cu_icp,,,,
+delta_18o_smow_1,88,keep,delta_18o_smow_1,,,,
+delta_18o_smow_analytical_replicate1,10,keep,delta_18o_smow_analytical_replicate1,,,,
+fe_icp,17,keep,fe_icp,,,,
+hco3_cl_milli_molar,139,keep,hco3_cl_milli_molar,,,,
+hco3_rel,48,keep,hco3_rel,,,,
+k_icp,18,keep,k_icp,,,,
+k_na_milli_molar,246,keep,k_na_milli_molar,,,,
+k_sr_milli_molar,247,keep,k_sr_milli_molar,,,,
+li_icp,17,keep,li_icp,,,,
+mg_ca_milli_molar,247,keep,mg_ca_milli_molar,,,,
+mg_icp,18,keep,mg_icp,,,,
+mg_na_milli_molar,246,keep,mg_na_milli_molar,,,,
+mg_rel,48,keep,mg_rel,,,,
+mn_icp,17,keep,mn_icp,,,,
+na_cl_milli_molar,140,keep,na_cl_milli_molar,,,,
+na_cl_s04_t_d_s,138,keep,na_cl_s04_t_d_s,,,,
+na_icp,18,keep,na_icp,,,,
+na_k_cl_milli_molar,139,keep,na_k_cl_milli_molar,,,,
+na_so4_cl,1,keep,na_so4_cl,,,,
+na_so4_cl_sum,46,keep,na_so4_cl_sum,,,,
+nak_meq,53,keep,nak_meq,,,,
+nak_rel,48,keep,nak_rel,,,,
+nbs_987_a,210,keep,nbs_987_a,,,,
+nbs_987_b,172,keep,nbs_987_b,,,,
+ni_icp,17,keep,ni_icp,,,,
+p_icp,17,keep,p_icp,,,,
+pct_ecoli_of_total_coliform,26,keep,pct_ecoli_of_total_coliform,,,,
+saturation_index_w_respect_to_calcite,183,keep,saturation_index_w_respect_to_calcite,,,,
+saturation_index_w_respect_to_dolomite,183,keep,saturation_index_w_respect_to_dolomite,,,,
+si_icp,18,keep,si_icp,,,,
+so4_rel,48,keep,so4_rel,,,,
+sr_2sigma,1044,keep,sr_2sigma,,,,
+sr_ca,1,keep,sr_ca,,,,
+sr_ca_molar_x1000,247,keep,sr_ca_molar_x1000,,,,
+sr_ca_ratio,53,keep,sr_ca_ratio,,,,
+sr_icp,17,keep,sr_icp,,,,
+sr_mg,1,keep,sr_mg,,,,
+sr_mg_milli_molar,247,keep,sr_mg_milli_molar,,,,
+sr_mg_ratio,53,keep,sr_mg_ratio,,,,
+sr_na_milli_molar_x1000,246,keep,sr_na_milli_molar_x1000,,,,
+sr_standard_name,570,keep,sr_standard_name,,,,
+sr_standard_value,471,keep,sr_standard_value,,,,
+titration_to_4_5_endpoint_ml_of_0_1_n_h2so4,196,keep,titration_to_4_5_endpoint_ml_of_0_1_n_h2so4,,,,
+total_anions_meq,53,keep,total_anions_meq,,,,
+total_anions_ppm_ug_g,141,keep,total_anions_ppm_ug_g,,,,
+total_cations_meq,53,keep,total_cations_meq,,,,
+total_cations_ppm_ug_g,254,keep,total_cations_ppm_ug_g,,,,
+zn_icp,17,keep,zn_icp,,,,
