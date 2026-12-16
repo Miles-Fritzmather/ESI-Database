@@ -1,0 +1,116 @@
+==============================================================================
+WALNUT CREEK WATER-QUALITY DATA REPORT
+==============================================================================
+
+Source: watersheds.db  (data built transiently; no table persisted)
+Scope:  Walnut Creek Waste Treatment Plant sites + MW-8 (watershed='Walnut')
+
+SUMMARY
+------------------------------------------------------------------------------
+  Total measurements : 371
+    field results    : 9
+    lab results      : 362
+  Distinct samples   : 9
+  Distinct analytes  : 122
+
+SOURCE SPREADSHEETS
+------------------------------------------------------------------------------
+  Banner_Master_110524HS (version 1).xlsb.xlsx
+    samples=3   measurements=146
+  Christian Supp Data.xlsx
+    samples=2   measurements=126
+  Banner_Master_110524HS.xlsx
+    samples=3   measurements=53
+  MasterData_Urban Watershed_02.14.23 (V3).xlsx
+    samples=1   measurements=46
+
+SITES
+------------------------------------------------------------------------------
+  MW-8         Austin Tap Water from Residence 8
+    watershed=Walnut                 coords=(30.31978, -97.68219)
+    samples=6   measurements=237
+
+  WCWWTP-1     Walnut Creek Waste Treatment Plant - raw influent sewage
+    watershed=Municipal Waste Water  coords=(30.28040, -97.65447)
+    samples=3   measurements=134
+
+SAMPLING DATES
+------------------------------------------------------------------------------
+  2002-09-06   WCWWTP-1     WCWWTP-1           65 measurements
+  2003-09-01   MW-8         MW-8               46 measurements
+  2003-09-01   MW-8         MW-8               15 measurements
+  2003-09-01   MW-8         MW-8               61 measurements
+  2003-09-01   MW-8         MW-8               46 measurements
+  unknown      MW-8                            50 measurements
+  unknown      MW-8                            19 measurements
+  unknown      WCWWTP-1                        50 measurements
+  unknown      WCWWTP-1                        19 measurements
+
+TOP ANALYTES (by measurement count)
+------------------------------------------------------------------------------
+  ca_mgl                                   mg/L         7
+  cl_mgl                                   mg/L         7
+  hco3_mgl                                 mg/L         7
+  k_mgl                                    mg/L         7
+  mg_mgl                                   mg/L         7
+  na_mgl                                   mg/L         7
+  no3_mgl                                  mg/L         7
+  so4_mgl                                  mg/L         7
+  sr87_sr86                                ratio        7
+  sr_mgl                                   mg/L         7
+  f_mgl                                    mg/L         5
+  ph                                       pH units     5
+  ba_ppb                                   ppb          4
+  br_ppm                                   mg/L         4
+  ca_meq                                   mEq/L        4
+  ca_mmol                                  mmol/L       4
+  ca_molar                                 M            4
+  charge_balance_pct                       %            4
+  cl_meq                                   mEq/L        4
+  cl_mmol                                  mmol/L       4
+  cl_molar                                 M            4
+  cu_ppb                                   ppb          4
+  f_meq                                    mEq/L        4
+  f_mmol                                   mmol/L       4
+  f_molar                                  M            4
+  fe_ppb                                   ppb          4
+  hco3_meq                                 mEq/L        4
+  hco3_mmol                                mmol/L       4
+  hco3_molar                               M            4
+  k_meq                                    mEq/L        4
+  k_mmol                                   mmol/L       4
+  k_molar                                  M            4
+  li_ppb                                   ppb          4
+  mg_meq                                   mEq/L        4
+  mg_mmol                                  mmol/L       4
+  mg_molar                                 M            4
+  na_meq                                   mEq/L        4
+  na_mmol                                  mmol/L       4
+  na_molar                                 M            4
+  no3_meq                                  mEq/L        4
+
+FIELD MEASUREMENTS (all)
+------------------------------------------------------------------------------
+  MW-8         2003-09-01   ph               9.5 pH units
+  MW-8         2003-09-01   ph               9.5 pH units
+  MW-8         2003-09-01   ph               9.5 pH units
+  MW-8         2003-09-01   ph               9.5 pH units
+  MW-8         2003-09-01   tds              195.93614207716433 mg/L
+  WCWWTP-1     2002-09-06   conductivity     740.0 µS/cm
+  WCWWTP-1     2002-09-06   ph               7.3 pH units
+  WCWWTP-1     2002-09-06   tds              434.87958489589164 mg/L
+  WCWWTP-1     2002-09-06   temperature      29.1 °C
+
+IN-SCOPE SAMPLES WITH NO MEASUREMENT DATA
+------------------------------------------------------------------------------
+  Walnut Creek Waste Treatment Plant - before chlorination
+    date=2002-09-06  label=WS2-090602-45
+    note=BGF collected sample suite | Flow: sewage
+
+  Walnut Creek Waste Treatment Plant - during chlorination
+    date=2002-09-06  label=WS3-090602-45
+    note=BGF collected sample suite, alk. run on 10ml of sample; titration missing endpoint | Flow: sewage
+
+==============================================================================
+END OF REPORT
+==============================================================================

@@ -1,0 +1,184 @@
+site_code,site_name,watershed,unresolved,n_samples
+JTAP,JTAP,Waller Creek,0,12
+1S10W,1S10W,Waller Creek,0,3
+1S13W,1S13W,Waller Creek,0,3
+1S16S,1S16S,Shoal Creek,0,3
+1S29O,1S29O,Onion Creek,0,3
+1S31O,1S31O,Onion Creek,0,3
+1S32O,1S32O,Onion Creek,0,3
+1S33O,1S33O,Onion Creek,0,3
+1S41W,1S41W,Waller Creek,0,3
+CF-A,CF-A,Waller Creek,0,3
+CF-B,CF-B,Waller Creek,0,3
+ONC-21.1,Downs Stream McKinney Falls,Onion Creek,0,3
+1S39S,Irrigated Soil -- Houston/Tarrant/Urban,Shoal Creek,0,3
+1S24W,Irrigated Soil -- Lewisville,Williamson Creek,0,3
+1S40S,Irrigated Soil -- Tarrant/Urban Land,Shoal Creek,0,3
+1S26SL,Irrigated Soil -- Volente,Slaughter Creek,0,3
+PB-B,PB-B,Waller Creek,0,3
+PB-C,PB-C,Waller Creek,0,3
+PB-δ,PB-δ,Waller Creek,0,3
+PB-δ REP,PB-δ REP,Waller Creek,0,3
+GGP,Pool Water,Waller Creek,0,3
+RAIN-021498,RAIN-021498,Shoal Creek,0,3
+RAIN-021698,RAIN-021698,Shoal Creek,0,3
+RAIN-022198-1702,RAIN-022198-1702,Shoal Creek,0,3
+RAIN-022198-1702-CR,RAIN-022198-1702-CR,Shoal Creek,0,3
+RAIN-022198-1740,RAIN-022198-1740,Shoal Creek,0,3
+RAIN-022198-1821,RAIN-022198-1821,Shoal Creek,0,3
+RAIN-122097,RAIN-122097,Shoal Creek,0,3
+TapON1,TapON1,Onion Creek,0,3
+TapON2,TapON2,Onion Creek,0,3
+TapON3,TapON3,Onion Creek,0,3
+TapON4,TapON4,Onion Creek,0,3
+TapSH1,TapSH1,Shoal Creek,0,3
+TapSH2,TapSH2,Shoal Creek,0,3
+TapSH3,TapSH3,Shoal Creek,0,3
+TapSH4,TapSH4,Shoal Creek,0,3
+TapSH5,TapSH5,Shoal Creek,0,3
+TapSL1,TapSL1,Slaughter Creek,0,3
+TapSL2,TapSL2,Slaughter Creek,0,3
+TapSL3,TapSL3,Slaughter Creek,0,3
+TapSL4,TapSL4,Slaughter Creek,0,3
+TapWC1,TapWC1,Waller Creek,0,3
+TapWC2,TapWC2,Waller Creek,0,3
+TapWC3,TapWC3,Waller Creek,0,3
+TapWC4,TapWC4,Waller Creek,0,3
+TapWL1,TapWL1,Williamson Creek,0,3
+TapWL2,TapWL2,Williamson Creek,0,3
+TapWL3,TapWL3,Williamson Creek,0,3
+TapWL4,TapWL4,Williamson Creek,0,3
+TapWL5,TapWL5,Williamson Creek,0,3
+1S28SL,Unirrigated Soil -- Speck,Slaughter Creek,0,3
+1S22W,Unirrigated Soil -- Tarrant,Williamson Creek,0,3
+1S09W,Unirrigated Soil -- Urban Land,Waller Creek,0,3
+1S15S,Unirrigated Soil -- Urban Land/Eddy,Shoal Creek,0,3
+WC-1A,WC-1A,Waller Creek,0,3
+WC-1B,WC-1B,Waller Creek,0,3
+WC-1C,WC-1C,Waller Creek,0,3
+Farm Well,Farm Well,Hill Country,0,2
+PW-1,Private Well 1,Hill Country,0,2
+PW-2,Private Well 2,Hill Country,0,2
+BAC-SX,Barton Creek at Bell Springs Rd. Sample Site - Above Roadcut - SOIL,Barton Creek,0,1
+ONC19.2T,Onion Creek in Onion Creek Park just south of Katdid Lane - By large cypress tree,Onion Creek,0,1
+ONC19.1T,Onion Creek in Onion Creek Park just south of Katydid Lane - ~60m Upstream crossing from the 'dead hawk tree',Onion Creek,0,1
+OC-SX,Onion Creek on Sky Ranch above Kirschberg - Terra Rosa - SOIL,Onion Creek,0,1
+PW-3,Private Well 3,Hill Country,0,1
+MW-14,UT Whitaker Fields SE Drinking Fountain,Waller Creek,0,1
+WIC-C,Williamson Creek Composite of Soil Samples,Williamson Creek,0,1
+BAC-C,Barton Creek Composite of Soil Samples,Barton Creek,0,0
+BUC-C,Bull Creek Composite of Soil Samples,Bull Creek,0,0
+MW11-090903-UF,MW-11,Waller Creek,0,0
+MW10-100803-UF,MW10-100803-UF,Onion Creek,0,0
+OC-C,Onion Creek Composite of Soil Samples,Onion Creek,0,0
+SHC-C1,Shoal Creek Composite of Soil Samples,Shoal Creek,0,0
+SHC-C2,Shoal Creek NEW Composite of Soil Samples - Average of all samples,Shoal Creek,0,0
+SLC-C,Slaughter Creek Composite of Soil Samples,Slaughter Creek,0,0
+WAC-C,Waller Creek Composite of Soil Samples,Waller Creek,0,0
+,CoA WWTP,,1,27
+,P40 Rep,Waller Creek,1,18
+,P108,Waller Creek,1,15
+,CF,Waller Creek,1,12
+,EC,Waller Creek,1,12
+,HD,Waller Creek,1,12
+,HH,Waller Creek,1,12
+,WD,Waller Creek,1,12
+,Blank,Onion Creek,1,9
+,P104,Waller Creek,1,9
+,US McKinney Falls Rep,Onion Creek,1,9
+,ONC 20.5,Onion Creek,1,7
+,FB,Bull Creek,1,6
+,ONC 20.1,Onion Creek,1,6
+,WW Rep,Waller Creek,1,6
+,Blank,Waller Creek,1,5
+,1S19B,Barton Creek,1,3
+,1S21B,Barton Creek,1,3
+,1S34WB,Bull Creek,1,3
+,1S34WB REP,Bull Creek,1,3
+,1S36WB-B,Bull Creek,1,3
+,1S42BL,Bull Creek,1,3
+,360-A,,1,3
+,360-B,,1,3
+,360-C,,1,3
+,CF SF1,Waller Creek,1,3
+,CF SF2,Waller Creek,1,3
+,CF SF3,Waller Creek,1,3
+,CF SF4,Waller Creek,1,3
+,DI Blank,Waller Creek,1,3
+,DSHG REP,Waller Creek,1,3
+,EC SF1,Waller Creek,1,3
+,EC SF2,Waller Creek,1,3
+,EC SF3,Waller Creek,1,3
+,FM Bridge (Site 12),Onion Creek,1,3
+,HD SF1,Waller Creek,1,3
+,HD SF2,Waller Creek,1,3
+,HD SF3,Waller Creek,1,3
+,HH SF1,Waller Creek,1,3
+,HH SF2,Waller Creek,1,3
+,HH SF3,Waller Creek,1,3
+,LBLK SF,Waller Creek,1,3
+,LPL SF1,Waller Creek,1,3
+,LPL SF2,Waller Creek,1,3
+,LPR SF1,Waller Creek,1,3
+,LPR SF2,Waller Creek,1,3
+,LPR SF3,Waller Creek,1,3
+,Loop 360/2222 Composite drips,Bull Creek,1,3
+,Loop 360/2222 Single Drip,Bull Creek,1,3
+,Mouth,Bull Creek,1,3
+,MouthRep,Bull Creek,1,3
+,SC-R,,1,3
+,SHS-R,,1,3
+,St Edward's Park,Bull Creek,1,3
+,TapBL1,Bull Creek,1,3
+,TapBR1,Barton Creek,1,3
+,TapBR2,Barton Creek,1,3
+,TapBR3,Barton Creek,1,3
+,TapBR4,Barton Creek,1,3
+,Twin Creek Rd Rep,Onion Creek,1,3
+,WD SF1,Waller Creek,1,3
+,WD SF2,Waller Creek,1,3
+,WD SF3,Waller Creek,1,3
+,Water beside tree #4161,Waller Creek,1,3
+,BOG-Springdale Parking Garage,Boggy Creek,1,2
+,Ullrich Water Treatment Plant - City Water (treated) (Anion Replicate),,1,2
+,"Williamson Creek at Manchaca Bridge
+(Cation Duplicate)",Williamson Creek,1,2
+,Amalgamation of Brick collected from Waller Creek - Ammonium Acetate Leachate,,1,1
+,Amalgamation of Brick collected from Waller Creek - Deionized Water Leachate,,1,1
+,Amalgamation of Brick collected from Waller Creek - HNO3 Leachate,,1,1
+,Asphalt - 1M Nitric Acid Dissolution,,1,1
+,Asphalt - Ammonium Acetate Leach Pretreatment,,1,1
+,Barton Creek,,1,1
+,Blank,Bull Creek,1,1
+,Blunn Creek,,1,1
+,Blunn Creek - 5 meters upstream of spring on east bank in Blunn Creek Preserve,,1,1
+,Bull Creek,,1,1
+,Cations measured by ICP MS at the University of Minnesota,,1,1
+,Cations measured by ICP MS at the University of Texas at Austin,,1,1
+,City of Austin - Water Treatment Lime,,1,1
+,Concrete - 1M Nitric Acid Dissolution,,1,1
+,Concrete - Ammonium Acetate Leach Pretreatment,,1,1
+,East Univ Apartment,Boggy Creek,1,1
+,Faucet on Irrigation System at Oakwood Cemetery,,1,1
+,Glen Rose Fm. - Celestite,Colorado River,1,1
+,Govalle C0,Boggy Creek,1,1
+,Govalle C1,Boggy Creek,1,1
+,Govalle Fountain,Boggy Creek,1,1
+,ONC 20.2,Onion Creek,1,1
+,Onion Creek,,1,1
+,Road resurfacing gravel from igneous origins in Uvalde County.,,1,1
+,Sample filtered through 0.20 um filter disc,,1,1
+,Sample filtered through 0.45 um filter disc,,1,1
+,Shoal Creek,,1,1
+,Slaughter Creek,,1,1
+,Slaughter Creek Wastewater Interceptor Tunnel,,1,1
+,Springdale Parking Garage,Boggy Creek,1,1
+,Tannehill Spring,Boggy Creek,1,1
+,Unfiltered,,1,1
+,Unknown Site,,1,1
+,Waller Creek,,1,1
+,Waller Creek at Ave. G Bridge - 15m downstream,Waller Creek,1,1
+,Williamson Creek,,1,1
+,"Williamson Creek at Mowinkle Drive
+(Cation Replicate)",Williamson Creek,1,1
+,below detection limit,,1,1

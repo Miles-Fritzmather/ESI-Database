@@ -126,3 +126,10 @@ To restore a previous version:
 ```bash
 git checkout <commit-hash> -- data/samples.db
 ```
+
+## Related projects (handoff)
+
+These folders are snapshots of related work, copied in so future developers have everything in one place.
+
+- `excel-translator/` — Python scripts that turn the lab Excel workbooks into SQLite/MySQL databases. Source, input workbooks and generated outputs all live under `excel-translator/venv/` (the folder is named `venv` but is **not** a virtualenv; it is un-ignored in `.gitignore`). Create a fresh virtualenv elsewhere to run it (needs pandas, openpyxl, pytest). Original local git history is not included.
+- `vivian-analytics/` — Excel-to-charts analysis pipeline (scrape, analyze, plot). See `vivian-analytics/README.md`. Install with `pip install -e "vivian-analytics[dev]"`. Its `data/` folder is force-added so the raw inputs and derived outputs are included.

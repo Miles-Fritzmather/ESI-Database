@@ -1,0 +1,124 @@
+{
+  "icpms_quant": {
+    "file": "icpms_quant.parquet",
+    "shape": [
+      5215,
+      24
+    ],
+    "columns": [
+      "source_file",
+      "source_row",
+      "folder",
+      "sample_id",
+      "sample_seq",
+      "sample_label",
+      "site",
+      "sample_family",
+      "is_blank",
+      "misc_info",
+      "sample_date",
+      "run_date",
+      "run_time",
+      "als_vial",
+      "dilution_factor",
+      "total_dilution",
+      "method",
+      "data_type",
+      "analyte",
+      "mass",
+      "channel",
+      "channel_label",
+      "value",
+      "detected"
+    ],
+    "units": {
+      "value": "\u00b5g/L"
+    },
+    "labels": {
+      "value": "Concentration",
+      "sample_date": "Collection date",
+      "run_date": "Analysis date",
+      "site": "Site",
+      "analyte": "Analyte",
+      "dilution_factor": "User dilution",
+      "total_dilution": "Total dilution"
+    },
+    "meta": {
+      "source_sheet": "ICP-MS results",
+      "source_count": 2
+    },
+    "provenance": {
+      "source": "multiple workbooks",
+      "sheet": null,
+      "cell_range": null,
+      "producer": "icpms_quant",
+      "parents": [],
+      "notes": {
+        "source_sheet": "ICP-MS results",
+        "sources": [
+          "/Users/miles/Code_Projects/Work/ESRI/vivian-analytics/data/raw/icpms_quant_2024-01-22.xlsx",
+          "/Users/miles/Code_Projects/Work/ESRI/vivian-analytics/data/raw/icpms_quant_ng_2025.xlsx"
+        ]
+      },
+      "produced_at": "2026-09-18T16:56:01.964777+00:00"
+    }
+  },
+  "icpms_cation_charge": {
+    "file": "icpms_cation_charge.parquet",
+    "shape": [
+      107,
+      10
+    ],
+    "columns": [
+      "source_file",
+      "site",
+      "series",
+      "sample_family",
+      "is_blank",
+      "plot_date",
+      "mean",
+      "std",
+      "n",
+      "run_date"
+    ],
+    "units": {
+      "mean": "meq/L",
+      "std": "meq/L"
+    },
+    "labels": {
+      "value": "Concentration",
+      "sample_date": "Collection date",
+      "run_date": "Analysis date",
+      "site": "Site",
+      "analyte": "Analyte",
+      "dilution_factor": "User dilution",
+      "total_dilution": "Total dilution",
+      "mean": "Cation charge",
+      "std": "Standard deviation",
+      "n": "Samples",
+      "plot_date": "Date",
+      "series": "Series",
+      "source_file": "Source file"
+    },
+    "meta": {
+      "source_sheet": "ICP-MS results",
+      "source_count": 2,
+      "grain": "source file x site x plot date",
+      "formula": "cation_meq=sum(\u00b5g/L * z/(M*1000)) over Li,Na,Mg,K,Ca,Sr,Ba; plot_date=collection date if present else analysis date; mean/std across samples of the same site and plot date; BLOD omitted"
+    },
+    "provenance": {
+      "source": "analyze:icpms_cation_charge",
+      "sheet": null,
+      "cell_range": null,
+      "producer": "icpms_cation_charge",
+      "parents": [
+        "icpms_quant"
+      ],
+      "notes": {
+        "grain": "source file x site x plot date",
+        "formula": "cation_meq=sum(\u00b5g/L * z/(M*1000)) over Li,Na,Mg,K,Ca,Sr,Ba; plot_date=collection date if present else analysis date; mean/std across samples of the same site and plot date; BLOD omitted"
+      },
+      "produced_at": "2026-09-18T16:56:02.067270+00:00"
+    }
+  }
+}

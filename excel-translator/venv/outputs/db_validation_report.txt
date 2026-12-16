@@ -1,0 +1,73 @@
+========================================================================
+DATABASE VALIDATION REPORT — 2026-07-15 22:49:57 UTC
+========================================================================
+
+Stray SQLite files removed from venv/outputs (kept combined_all.db):
+  - /Users/miles/Code_Projects/Work/ESRI/excel-translator/venv/outputs/combined_consolidated.db
+  - /Users/miles/Code_Projects/Work/ESRI/excel-translator/venv/outputs/combined_deduped.db
+
+Rebuilding combined_all.db from all configured inputs…
+
+  OK: build_combined_db.py finished
+
+Running pytest (venv/translators/tests)…
+------------------------------------------------------------------------
+============================= test session starts ==============================
+platform darwin -- Python 3.13.1, pytest-9.0.3, pluggy-1.6.0 -- /opt/homebrew/opt/python@3.13/bin/python3.13
+cachedir: .pytest_cache
+rootdir: /Users/miles/Code_Projects/Work/ESRI/excel-translator/venv/translators
+configfile: pytest.ini
+collecting ... collected 24 items
+
+tests/test_charge_balance_alignment.py::test_full_database_clone_rowcounts_match PASSED [  4%]
+tests/test_charge_balance_alignment.py::test_full_database_clone_lab_value_sum_matches PASSED [  8%]
+tests/test_charge_balance_alignment.py::test_each_table_fragment_rowcounts_match PASSED [ 12%]
+tests/test_charge_balance_alignment.py::test_lab_results_fragment_value_sum_matches_whole_db PASSED [ 16%]
+tests/test_charge_balance_alignment.py::test_global_meq_totals_match_full_vs_clone PASSED [ 20%]
+tests/test_charge_balance_alignment.py::test_submission_charge_balance_vs_stored_when_ions_present PASSED [ 25%]
+tests/test_charge_balance_alignment.py::test_global_meq_totals_match_subset_join_fragment PASSED [ 29%]
+tests/test_consolidate_sites.py::test_haversine_feet_short_distance PASSED [ 33%]
+tests/test_consolidate_sites.py::test_consolidate_merges_nearby_distinct_names PASSED [ 37%]
+tests/test_consolidate_sites.py::test_consolidate_then_dedupe_can_merge_visits PASSED [ 41%]
+tests/test_consolidate_sites.py::test_consolidate_does_not_merge_far_apart PASSED [ 45%]
+tests/test_dedupe_canonical.py::test_dedupe_removes_same_spot_day_and_lab_panel PASSED [ 50%]
+tests/test_dedupe_canonical.py::test_dedupe_keeps_same_day_different_field_measurements PASSED [ 54%]
+tests/test_dedupe_canonical.py::test_dedupe_keeps_same_day_different_lab_results PASSED [ 58%]
+tests/test_mirasol_extractor.py::test_mirasol_excludes_collection_dates_oct_2025_and_later PASSED [ 62%]
+tests/test_site_registry.py::test_parse_coord_handles_mixed_formats PASSED [ 66%]
+tests/test_site_registry.py::test_normalize_name_and_watershed PASSED    [ 70%]
+tests/test_site_registry.py::test_resolves_known_aliases[Shipe-Waller Creek-WAC-1] PASSED [ 75%]
+tests/test_site_registry.py::test_resolves_known_aliases[Shipe Park-Waller-WAC-1] PASSED [ 79%]
+tests/test_site_registry.py::test_resolves_known_aliases[WCKShipe-Waller-WAC-1] PASSED [ 83%]
+tests/test_site_registry.py::test_resolves_known_aliases[Vineland-Boggy Creek-BOG-2] PASSED [ 87%]
+tests/test_site_registry.py::test_resolves_known_aliases[Sky Ranch - Cliff Bend-Onion-ONC-13] PASSED [ 91%]
+tests/test_site_registry.py::test_unknown_name_is_unresolved PASSED      [ 95%]
+tests/test_site_registry.py::test_resolution_works_without_watershed_when_globally_unique PASSED [100%]
+
+============================== 24 passed in 4.49s ==============================
+------------------------------------------------------------------------
+
+CHARGE BALANCE SUMMARY (automated)
+------------------------------------------------------------------------
+Charge balance audit (MASTER / Banner submissions with stored CB and major-ion panel)
+  Submissions with stored charge_balance_pct: 1459
+  In scope (sample_key prefix master| or banner_hs_*|): 1096
+  Evaluated (min 0.05 meq each side, |stored|<=120%): 121
+  Passed (|computed-stored| <= 3.5%): 118
+  Fail rate (of evaluated): 2.48%
+  First failures (lab_submission_id, sample_key, stored%, computed%):
+    4855	banner_hs_v1|Davis Water Treatment Plant - City Water (treated)|unknown|na	3.945	-18.839684655225398
+    4856	banner_hs_v1|Green Water Treatment Plant - City Water (treated)|unknown|na	3.846	-16.128138190950075
+    4857	banner_hs_v1|Ullrich Water Treatment Plant - City Water (treated)|unknown|na	-0.5744	-21.23641969783026
+
+
+MANUAL CHECKLIST (edit this file to mark done: change [ ] to [x])
+------------------------------------------------------------------------
+[x] Automated pytest suite exited successfully (code 0).
+[x] Reviewed stray-database cleanup (2 path(s) removed).
+[ ] Spot-checked charge balance failures (first rows in summary) against source spreadsheets.
+[x] Confirmed combined_all.db is the only *.db under venv/outputs/ (auto: yes).
+[ ] Archived or backed up anything still needed from removed .db files.
+
+Report written to: /Users/miles/Code_Projects/Work/ESRI/excel-translator/venv/outputs/db_validation_report.txt
+========================================================================
